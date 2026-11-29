@@ -2,7 +2,10 @@
  "envios": [
   {
    "id": "l100ewvw-1chc67i",
+   "jurisdiccion": "Córdoba",
+   "actualizado": "2026-10-22T21:02:07.866Z",
    "licitacion": "Licitación Pública Digital N° 2026/000109 (Cotización 2026/000109)",
+   "objeto": "Construcción Nuevo Hospital de Oliva - Dpto. Tercero Arriba",
    "registros": [
     {
      "empresa": "AMG Obras Civiles S.A.",
@@ -25,14 +28,14 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "objeto": "Construcción Nuevo Hospital de Oliva - Dpto. Tercero Arriba",
-   "jurisdiccion": "Córdoba",
-   "actualizado": "2026-10-22T21:02:07.866Z"
+   ]
   },
   {
    "id": "l102tgn0-bunmbv",
+   "licitacion": "Licitación Pública Nacional N° 06/2026",
+   "objeto": "Obra: Centro de Salud. Nuevo Edificio. Barrio Procrear. Zapala - Programa de Desarrollo Urbano y Mejora del Hábitat en la Provincia del Neuquén (AR-L1420 BID)",
    "actualizado": "2026-11-17T14:32:33.424Z",
+   "jurisdiccion": "Neuquén",
    "registros": [
     {
      "empresa": "Grupo Abaco S.A.",
@@ -41,10 +44,7 @@
      "tipo": "abierto",
      "via": "outlook"
     }
-   ],
-   "objeto": "Obra: Centro de Salud. Nuevo Edificio. Barrio Procrear. Zapala - Programa de Desarrollo Urbano y Mejora del Hábitat en la Provincia del Neuquén (AR-L1420 BID)",
-   "licitacion": "Licitación Pública Nacional N° 06/2026",
-   "jurisdiccion": "Neuquén"
+   ]
   },
   {
    "id": "l10rxh2d-13b5583",
@@ -58,15 +58,15 @@
      "email": "cronec@cronecsrl.com.ar"
     }
    ],
-   "actualizado": "2026-10-26T17:45:32.429Z",
    "objeto": "Adicional N° 1 de la obra de readecuación de la instalación eléctrica del edificio del Registro Civil",
-   "jurisdiccion": "Salta"
+   "jurisdiccion": "Salta",
+   "actualizado": "2026-10-26T17:45:32.429Z"
   },
   {
    "id": "l10si4qk-10ucbwc",
+   "licitacion": "AR-UCEPO-356826-CW-RFB-BIS (LPN 01/23 - cesión de contrato)",
    "objeto": "Construcción de 141 viviendas, locales e infraestructura - Barrio Costa Esperanza, Partido de General San Martín (cesión de contrato)",
    "jurisdiccion": "Buenos Aires",
-   "licitacion": "AR-UCEPO-356826-CW-RFB-BIS (LPN 01/23 - cesión de contrato)",
    "registros": [
     {
      "via": "novedad",
@@ -80,10 +80,8 @@
   },
   {
    "id": "l10vxh93-1d26c3f",
-   "objeto": "Ingeniería, construcción y equipamiento de la Línea F de subterráneos (Barracas - Plaza Italia), 12 estaciones: obras civiles y sistemas de infraestructura necesarios para la operación",
-   "jurisdiccion": "CABA",
    "licitacion": "Licitación Pública Nacional e Internacional N° 10241-0094-LPU25",
-   "actualizado": "2026-10-09T19:46:47.637Z",
+   "jurisdiccion": "CABA",
    "registros": [
     {
      "email": "eleprint@eleprintsa.com.ar",
@@ -106,11 +104,12 @@
      "tipo": "abierto",
      "via": "outlook"
     }
-   ]
+   ],
+   "actualizado": "2026-10-09T19:46:47.637Z",
+   "objeto": "Ingeniería, construcción y equipamiento de la Línea F de subterráneos (Barracas - Plaza Italia), 12 estaciones: obras civiles y sistemas de infraestructura necesarios para la operación"
   },
   {
    "id": "l113u5jm-12i90ei",
-   "jurisdiccion": "Córdoba",
    "registros": [
     {
      "email": "tecnacsrl@gmail.com",
@@ -120,14 +119,17 @@
      "via": "outlook"
     }
    ],
+   "objeto": "Pavimentación de hormigón de 20 cuadras de la ciudad (parte del plan de 140 cuadras)",
    "licitacion": "s/nro",
    "actualizado": "2026-10-09T19:54:20.389Z",
-   "objeto": "Pavimentación de hormigón de 20 cuadras de la ciudad (parte del plan de 140 cuadras)"
+   "jurisdiccion": "Córdoba"
   },
   {
    "id": "l11hhkwg-18jx93m",
    "actualizado": "2026-10-26T15:46:30.349Z",
+   "objeto": "Desagüe pluvial Mengelle",
    "jurisdiccion": "Río Negro",
+   "licitacion": "Licitación Pública N° 22/26",
    "registros": [
     {
      "empresa": "Arideros",
@@ -143,13 +145,12 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "licitacion": "Licitación Pública N° 22/26",
-   "objeto": "Desagüe pluvial Mengelle"
+   ]
   },
   {
    "id": "l12gg3zx-1yb8u7h",
    "jurisdiccion": "Río Negro",
+   "licitacion": "Licitación Pública N° 8/2026",
    "registros": [
     {
      "empresa": "RIMSOL S.A.",
@@ -174,15 +175,14 @@
     }
    ],
    "objeto": "Reparación, bacheo y repavimentación de la Ruta Provincial 82 en Bariloche, seis tramos, aprox. 2.761 metros",
-   "actualizado": "2026-10-27T19:02:50.587Z",
-   "licitacion": "Licitación Pública N° 8/2026"
+   "actualizado": "2026-10-27T19:02:50.587Z"
   },
   {
    "id": "l13owu2c-awovk2",
-   "jurisdiccion": "Mendoza",
-   "actualizado": "2026-11-24T13:21:49.793Z",
-   "licitacion": "Expte. EX-2026-08091594-GDEMZA-DPV",
    "objeto": "Reconstrucción alcantarilla sobre arroyo Aisol en Ruta Provincial N° 173, Departamento San Rafael",
+   "actualizado": "2026-11-24T13:21:49.793Z",
+   "jurisdiccion": "Mendoza",
+   "licitacion": "Expte. EX-2026-08091594-GDEMZA-DPV",
    "registros": [
     {
      "empresa": "Camiletti S.A.",
@@ -195,7 +195,6 @@
   },
   {
    "id": "l1430000-157wq0o",
-   "jurisdiccion": "CABA",
    "registros": [
     {
      "empresa": "La Mantovana de Servicios Generales S.A.",
@@ -212,13 +211,13 @@
      "via": "novedad"
     }
    ],
+   "jurisdiccion": "CABA",
    "actualizado": "2026-10-22T21:02:52.725Z",
    "objeto": "Contratación de la gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones de cinco establecimientos hospitalarios del Grupo N° 1, incluida la ejecución de trabajos d",
    "licitacion": "Licitación Pública de Obra Pública N° 401-0052-LPU26 (Grupo N° 1) - EX-2026-35758617-GCABA-DGACSA"
   },
   {
    "id": "l14grobi-e7ucoo",
-   "licitacion": "Licitación Privada N° 03/26 DOSC-DCU",
    "objeto": "Completamiento de instalación contra incendio - Nave 2 - Facultad de Ciencias Médicas (FCM)",
    "registros": [
     {
@@ -229,12 +228,12 @@
      "via": "outlook"
     }
    ],
+   "licitacion": "Licitación Privada N° 03/26 DOSC-DCU",
    "jurisdiccion": "Nación",
    "actualizado": "2026-11-24T13:44:17.703Z"
   },
   {
    "id": "l1557ihk-wvf1s4",
-   "objeto": "Desvío de tránsito pesado RP 91, segunda etapa - Renglón 1: repavimentación de 11.000 m con losas de hormigón y dos rotondas en el acceso a Timbúes (iluminación LED, señalización, adecuación de cruces",
    "registros": [
     {
      "empresa": "UT Vial Agro - Rovial",
@@ -252,13 +251,15 @@
     }
    ],
    "actualizado": "2026-11-13T15:54:55.982Z",
-   "licitacion": "s/nro",
-   "jurisdiccion": "Santa Fe"
+   "objeto": "Desvío de tránsito pesado RP 91, segunda etapa - Renglón 1: repavimentación de 11.000 m con losas de hormigón y dos rotondas en el acceso a Timbúes (iluminación LED, señalización, adecuación de cruces",
+   "jurisdiccion": "Santa Fe",
+   "licitacion": "s/nro"
   },
   {
    "id": "l15ig5yl-dbtqzz",
-   "objeto": "Servicio de mantenimiento edilicio para diversas dependencias del Ministerio de Infraestructura y Servicios Públicos",
    "jurisdiccion": "Buenos Aires",
+   "objeto": "Servicio de mantenimiento edilicio para diversas dependencias del Ministerio de Infraestructura y Servicios Públicos",
+   "licitacion": "Licitación Pública N° 32/2026 - Proceso de Compra PBAC 135-0513-LPU26",
    "registros": [
     {
      "email": "info@lymesa.com.ar",
@@ -268,13 +269,13 @@
      "tipo": "enviado"
     }
    ],
-   "actualizado": "2026-10-26T17:45:34.592Z",
-   "licitacion": "Licitación Pública N° 32/2026 - Proceso de Compra PBAC 135-0513-LPU26"
+   "actualizado": "2026-10-26T17:45:34.592Z"
   },
   {
    "id": "l15v144w-48jc6q",
    "jurisdiccion": "Río Negro",
    "objeto": "Primeras obras de emergencia en Rutas Nacionales 22 y 151 (4 obras): 1) RN 22 km 887,5-995 Río Colorado-Choele Choel (fresado, carpetas, bacheo, terraplenes y banquinas) $1.660 M; 2) RN 22 km 997,4-1.",
+   "actualizado": "2026-11-18T20:03:27.106Z",
    "licitacion": "s/nro",
    "registros": [
     {
@@ -291,11 +292,13 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ],
-   "actualizado": "2026-11-18T20:03:27.106Z"
+   ]
   },
   {
    "id": "l166ei80-pfbrue",
+   "objeto": "Complejo Arizu: Proyecto de la Ciudad del Vino y Proyecto de Estacionamiento (refuncionalización del predio de la ex bodega/champañera Arizu como polo enoturístico, cultural y de innovación, con playa",
+   "actualizado": "2026-11-13T15:58:31.102Z",
+   "licitacion": "Licitación Pública N° 1086/2026",
    "registros": [
     {
      "empresa": "Laugero Construcciones",
@@ -319,16 +322,11 @@
      "via": "outlook"
     }
    ],
-   "licitacion": "Licitación Pública N° 1086/2026",
-   "jurisdiccion": "Mendoza",
-   "actualizado": "2026-11-13T15:58:31.102Z",
-   "objeto": "Complejo Arizu: Proyecto de la Ciudad del Vino y Proyecto de Estacionamiento (refuncionalización del predio de la ex bodega/champañera Arizu como polo enoturístico, cultural y de innovación, con playa"
+   "jurisdiccion": "Mendoza"
   },
   {
    "id": "l173hujh-ecstdt",
-   "jurisdiccion": "Santa Cruz",
-   "objeto": "Nueva planta de tratamiento de aguas residuales con destino a Las Heras, Provincia de Santa Cruz",
-   "licitacion": "Licitación Pública N° 24/SP/2026",
+   "actualizado": "2026-11-13T15:52:54.806Z",
    "registros": [
     {
      "empresa": "Rovella Carranza S.A.",
@@ -338,7 +336,9 @@
      "via": "outlook"
     }
    ],
-   "actualizado": "2026-11-13T15:52:54.806Z"
+   "objeto": "Nueva planta de tratamiento de aguas residuales con destino a Las Heras, Provincia de Santa Cruz",
+   "jurisdiccion": "Santa Cruz",
+   "licitacion": "Licitación Pública N° 24/SP/2026"
   },
   {
    "id": "l17whge9-9qmg1a",
@@ -351,22 +351,21 @@
      "empresa": "CONINSA S.A. - LÁZARO CONSTRUCCIONES S.A. - USIMIX S.R.L. - UT Mercedes"
     }
    ],
-   "jurisdiccion": "Buenos Aires",
-   "actualizado": "2026-10-26T16:01:31.201Z",
    "objeto": "Recambio Acueducto del Anillo de Distribución de Mercedes",
-   "licitacion": "Licitación Pública Internacional N° 3/25 (CAF)"
+   "licitacion": "Licitación Pública Internacional N° 3/25 (CAF)",
+   "actualizado": "2026-10-26T16:01:31.201Z",
+   "jurisdiccion": "Buenos Aires"
   },
   {
    "id": "l19s0tcs-iw4igc",
-   "actualizado": "2026-10-30T15:38:57.884Z",
-   "registros": [],
-   "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 552/2026",
    "jurisdiccion": "Salta",
+   "actualizado": "2026-10-30T15:38:57.884Z",
+   "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 552/2026",
+   "registros": [],
    "objeto": "Construcción de cordón cuneta y veredas (1.288 m) - localidad de Cobres"
   },
   {
    "id": "l19vltyu-1g8qzqk",
-   "actualizado": "2026-11-17T14:33:27.058Z",
    "licitacion": "Licitación Pública Nacional N° 05/2026",
    "objeto": "Obra: Urbanización Integral Barrio Aitue, Chacra 30, San Martín de los Andes - Programa de Desarrollo Urbano y Mejora del Hábitat en la Provincia del Neuquén (AR-L1420 - BID)",
    "registros": [
@@ -392,11 +391,15 @@
      "via": "outlook"
     }
    ],
+   "actualizado": "2026-11-17T14:33:27.058Z",
    "jurisdiccion": "Neuquén"
   },
   {
    "id": "l19x015n-vkmozz",
+   "actualizado": "2026-11-18T14:34:35.692Z",
    "licitacion": "s/nro",
+   "jurisdiccion": "Neuquén",
+   "objeto": "Ampliación de los talleres de la EPET N° 10 de Plaza Huincul: nuevo módulo educativo de 1.235 m² cubiertos con cuatro talleres (dos eléctricos, uno hidráulico, uno neumático), laboratorio, cocina didá",
    "registros": [
     {
      "fecha": "2026-10-22",
@@ -440,16 +443,10 @@
      "tipo": "abierto",
      "via": "outlook"
     }
-   ],
-   "objeto": "Ampliación de los talleres de la EPET N° 10 de Plaza Huincul: nuevo módulo educativo de 1.235 m² cubiertos con cuatro talleres (dos eléctricos, uno hidráulico, uno neumático), laboratorio, cocina didá",
-   "jurisdiccion": "Neuquén",
-   "actualizado": "2026-11-18T14:34:35.692Z"
+   ]
   },
   {
    "id": "l1ahx1w1-eu209",
-   "objeto": "Construcción Colector Cloacal Colonia Segovia Etapa II - Sistema El Paramillo, Departamento de Guaymallén",
-   "jurisdiccion": "Mendoza",
-   "actualizado": "2026-11-24T13:14:52.562Z",
    "registros": [
     {
      "empresa": "Corporación del Sur S.A. - Laugero Construcciones S.A. - Tecnoredes y Obras S.R.L. UT",
@@ -466,13 +463,13 @@
      "via": "outlook"
     }
    ],
-   "licitacion": "Licitación Pública Nacional N° 3/26"
+   "jurisdiccion": "Mendoza",
+   "licitacion": "Licitación Pública Nacional N° 3/26",
+   "objeto": "Construcción Colector Cloacal Colonia Segovia Etapa II - Sistema El Paramillo, Departamento de Guaymallén",
+   "actualizado": "2026-11-24T13:14:52.562Z"
   },
   {
    "id": "l1asnz4t-1oorz0v",
-   "jurisdiccion": "Neuquén",
-   "objeto": "Construcción de un nuevo Centro Deportivo Comunitario (CDC) en Junín de los Andes - 1.500 m2 cubiertos",
-   "licitacion": "s/nro",
    "registros": [
     {
      "empresa": "Marín Construcciones S.A.",
@@ -538,12 +535,15 @@
      "via": "outlook"
     }
    ],
-   "actualizado": "2026-11-13T16:00:41.790Z"
+   "jurisdiccion": "Neuquén",
+   "licitacion": "s/nro",
+   "actualizado": "2026-11-13T16:00:41.790Z",
+   "objeto": "Construcción de un nuevo Centro Deportivo Comunitario (CDC) en Junín de los Andes - 1.500 m2 cubiertos"
   },
   {
    "id": "l1b9g2vu-maol44",
-   "actualizado": "2026-10-22T21:02:36.634Z",
    "licitacion": "Licitación Pública de Obra Pública N° 401-0058-LPU26 (Grupo N° 7) - EX-2026-36042751-GCABA-DGACSA",
+   "actualizado": "2026-10-22T21:02:36.634Z",
    "jurisdiccion": "CABA",
    "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 7 (salud mental): Centro de Salud Mental CESAM 03 Dr. Arturo Ameghino, Hospital de Emergencias Ps",
    "registros": [
@@ -579,10 +579,10 @@
   },
   {
    "id": "l1bx1owm-v80sum",
-   "licitacion": "Licitación Pública N° 6/2026 (Vialidad Rionegrina)",
-   "objeto": "Refuncionalización y repavimentación de las Rutas Provinciales N° 1 y N° 51 (Viedma). Firma del contrato de obra",
    "jurisdiccion": "Río Negro",
    "actualizado": "2026-10-26T16:01:32.622Z",
+   "licitacion": "Licitación Pública N° 6/2026 (Vialidad Rionegrina)",
+   "objeto": "Refuncionalización y repavimentación de las Rutas Provinciales N° 1 y N° 51 (Viedma). Firma del contrato de obra",
    "registros": [
     {
      "email": "info@ingenieria-arquitectura.com",
@@ -595,6 +595,10 @@
   },
   {
    "id": "l1dxphw9-znmpkf",
+   "licitacion": "Licitación Pública N° 1/26",
+   "objeto": "Construcción, montaje, conexión, operación y mantenimiento del Parque Solar Fotovoltaico de 15 MW de General Pico",
+   "actualizado": "2026-10-26T17:45:36.365Z",
+   "jurisdiccion": "La Pampa",
    "registros": [
     {
      "tipo": "enviado",
@@ -603,11 +607,7 @@
      "fecha": "2026-10-26",
      "via": "outlook"
     }
-   ],
-   "actualizado": "2026-10-26T17:45:36.365Z",
-   "objeto": "Construcción, montaje, conexión, operación y mantenimiento del Parque Solar Fotovoltaico de 15 MW de General Pico",
-   "jurisdiccion": "La Pampa",
-   "licitacion": "Licitación Pública N° 1/26"
+   ]
   },
   {
    "id": "l1e2cqmx-uuaft3",
@@ -627,21 +627,23 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 3: Hospital de Odontología José Dueñas, Hospital de Oftalmología Santa Lucía, Hospital de Oncolog",
-   "jurisdiccion": "CABA",
    "licitacion": "Licitación Pública de Obra Pública N° 401-0054-LPU26 (Grupo N° 3)",
-   "actualizado": "2026-10-22T21:02:43.047Z"
+   "actualizado": "2026-10-22T21:02:43.047Z",
+   "jurisdiccion": "CABA",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 3: Hospital de Odontología José Dueñas, Hospital de Oftalmología Santa Lucía, Hospital de Oncolog"
   },
   {
    "id": "l1f0wu4g-xr6e7z",
-   "registros": [],
-   "objeto": "Ampliación de cocina y refacciones en la Escuela Especial N° 24 de Cipolletti (cocina con despensa y sala de máquinas, sanitarios, comedor, aula, instalaciones de gas, agua, cloacas y electricidad, pa",
-   "actualizado": "2026-10-30T17:12:59.316Z",
    "jurisdiccion": "Río Negro",
-   "licitacion": "Licitación Pública N° 58/2025 (Expte. 231.522-EDU-2025)"
+   "actualizado": "2026-10-30T17:12:59.316Z",
+   "licitacion": "Licitación Pública N° 58/2025 (Expte. 231.522-EDU-2025)",
+   "registros": [],
+   "objeto": "Ampliación de cocina y refacciones en la Escuela Especial N° 24 de Cipolletti (cocina con despensa y sala de máquinas, sanitarios, comedor, aula, instalaciones de gas, agua, cloacas y electricidad, pa"
   },
   {
    "id": "l1ffe0ui-16e54ig",
+   "licitacion": "Licitación Pública N° 24/2026 (Res. 0799-DPV-2026)",
+   "actualizado": "2026-11-18T13:18:43.450Z",
    "registros": [
     {
      "fecha": "2026-11-11",
@@ -658,17 +660,11 @@
      "via": "outlook"
     }
    ],
-   "actualizado": "2026-11-18T13:18:43.450Z",
-   "jurisdiccion": "San Juan",
    "objeto": "Transformación en autovía de la Ruta Nacional 40 Norte entre Callejón Blanco (km 3471,74) y calle Rawson (km 3476,67), 4,93 km: cuatro carriles con barrera central de hormigón, colectoras, accesos, bi",
-   "licitacion": "Licitación Pública N° 24/2026 (Res. 0799-DPV-2026)"
+   "jurisdiccion": "San Juan"
   },
   {
    "id": "l1fkb7bp-1bqfm25",
-   "objeto": "Refacción, restauración y puesta en valor de la Escuela N° 15 Normal \"Domingo Faustino Sarmiento\".",
-   "actualizado": "2026-10-22T21:03:01.049Z",
-   "licitacion": "Licitación Pública N° 09-2026",
-   "jurisdiccion": "Entre Ríos",
    "registros": [
     {
      "empresa": "Calaco Construcciones S.R.L.",
@@ -698,14 +694,14 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ]
+   ],
+   "jurisdiccion": "Entre Ríos",
+   "licitacion": "Licitación Pública N° 09-2026",
+   "objeto": "Refacción, restauración y puesta en valor de la Escuela N° 15 Normal \"Domingo Faustino Sarmiento\".",
+   "actualizado": "2026-10-22T21:03:01.049Z"
   },
   {
    "id": "l1fnad6c-exmlyp",
-   "licitacion": "Licitación Pública 10/26 (EX-2026-02527737- -ARCA-SECFDVAFCU#SDGOAI)",
-   "objeto": "Adecuaciones varias en edificio sede Área de Control Integrado Uspallata",
-   "jurisdiccion": "Mendoza",
-   "actualizado": "2026-10-26T17:45:33.724Z",
    "registros": [
     {
      "via": "outlook",
@@ -714,14 +710,14 @@
      "email": "planinkasrl@speedy.com.ar",
      "tipo": "enviado"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública 10/26 (EX-2026-02527737- -ARCA-SECFDVAFCU#SDGOAI)",
+   "jurisdiccion": "Mendoza",
+   "actualizado": "2026-10-26T17:45:33.724Z",
+   "objeto": "Adecuaciones varias en edificio sede Área de Control Integrado Uspallata"
   },
   {
    "id": "l1ga7sku-u9v9xo",
-   "jurisdiccion": "La Pampa",
-   "licitacion": "Licitación Pública Nacional e Internacional N° 1/26",
-   "objeto": "Concesión de explotación hidrocarburífera del área El Medanito por 25 años",
-   "actualizado": "2026-11-18T20:23:28.762Z",
    "registros": [
     {
      "empresa": "Capex S.A.",
@@ -737,12 +733,16 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ]
+   ],
+   "actualizado": "2026-11-18T20:23:28.762Z",
+   "licitacion": "Licitación Pública Nacional e Internacional N° 1/26",
+   "objeto": "Concesión de explotación hidrocarburífera del área El Medanito por 25 años",
+   "jurisdiccion": "La Pampa"
   },
   {
    "id": "l1hxzdmw-43n52m",
-   "objeto": "Refacción de baños y laboratorio - Museo de Arqueología de Alta Montaña",
-   "jurisdiccion": "Salta",
+   "actualizado": "2026-10-26T17:45:30.993Z",
+   "licitacion": "Adjudicación Simple N° 02/26 - Resolución SOP N° 538/2026",
    "registros": [
     {
      "fecha": "2026-10-26",
@@ -752,14 +752,14 @@
      "via": "outlook"
     }
    ],
-   "actualizado": "2026-10-26T17:45:30.993Z",
-   "licitacion": "Adjudicación Simple N° 02/26 - Resolución SOP N° 538/2026"
+   "objeto": "Refacción de baños y laboratorio - Museo de Arqueología de Alta Montaña",
+   "jurisdiccion": "Salta"
   },
   {
    "id": "l1imdhci-154yqo",
-   "actualizado": "2026-10-22T21:03:40.168Z",
-   "licitacion": "Licitación Pública N° 20/26",
    "jurisdiccion": "Río Negro",
+   "licitacion": "Licitación Pública N° 20/26",
+   "actualizado": "2026-10-22T21:03:40.168Z",
    "objeto": "Construcción de la nueva Plaza Las Hortensias (aprox. 4.811 m²: parquización, iluminación, mobiliario urbano, veredas perimetrales y senderos internos, juegos)",
    "registros": [
     {
@@ -773,7 +773,8 @@
   },
   {
    "id": "l1in06id-zinoat",
-   "jurisdiccion": "Nación",
+   "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Chaco-Santa Fe de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración, reparación, ampliación, conservación ",
+   "actualizado": "2026-10-13T15:32:00.121Z",
    "registros": [
     {
      "email": "info@jepitonsa.com.ar",
@@ -783,14 +784,11 @@
      "via": "outlook"
     }
    ],
-   "licitacion": "Licitación Pública Nacional e Internacional 504-0001-LPU26 — Etapa III, Tramo Chaco-Santa Fe",
-   "actualizado": "2026-10-13T15:32:00.121Z",
-   "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Chaco-Santa Fe de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración, reparación, ampliación, conservación "
+   "jurisdiccion": "Nación",
+   "licitacion": "Licitación Pública Nacional e Internacional 504-0001-LPU26 — Etapa III, Tramo Chaco-Santa Fe"
   },
   {
    "id": "l1j1q63-9buh6z",
-   "jurisdiccion": "Córdoba",
-   "actualizado": "2026-10-22T21:02:21.736Z",
    "registros": [
     {
      "empresa": "Vadieg S.A.",
@@ -800,13 +798,15 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Mantenimiento y reparación de puentes existentes en la red vial pavimentada de la Provincia de Córdoba",
-   "licitacion": "Licitación Pública Digital N° 2026/000113 (Expte. 0045-027674/2026)"
+   "jurisdiccion": "Córdoba",
+   "actualizado": "2026-10-22T21:02:21.736Z",
+   "licitacion": "Licitación Pública Digital N° 2026/000113 (Expte. 0045-027674/2026)",
+   "objeto": "Mantenimiento y reparación de puentes existentes en la red vial pavimentada de la Provincia de Córdoba"
   },
   {
    "id": "l1j5trv0-nrno7u",
+   "jurisdiccion": "Neuquén",
    "actualizado": "2026-10-26T17:45:35.477Z",
-   "objeto": "Construcción de un Centro Deportivo Comunitario en Villa El Chocón",
    "registros": [
     {
      "fecha": "2026-10-26",
@@ -816,13 +816,15 @@
      "empresa": "Mecall SRL"
     }
    ],
-   "jurisdiccion": "Neuquén",
-   "licitacion": "Licitación Pública N° 06/26"
+   "licitacion": "Licitación Pública N° 06/26",
+   "objeto": "Construcción de un Centro Deportivo Comunitario en Villa El Chocón"
   },
   {
    "id": "l1j9324g-1wl30yv",
-   "jurisdiccion": "Mendoza",
    "licitacion": "Licitación Pública 08/26 (EX-2026-02215160--ARCA-SECFDVAFCU#SDGOAI)",
+   "jurisdiccion": "Mendoza",
+   "actualizado": "2026-10-26T17:45:34.164Z",
+   "objeto": "Adquisición, traslado, instalación y puesta en funcionamiento de construcciones modulares transportables adaptadas a caniles para las Aduanas de Mendoza y San Juan",
    "registros": [
     {
      "email": "info@dicla.com.ar",
@@ -831,13 +833,10 @@
      "tipo": "enviado",
      "fecha": "2026-10-26"
     }
-   ],
-   "actualizado": "2026-10-26T17:45:34.164Z",
-   "objeto": "Adquisición, traslado, instalación y puesta en funcionamiento de construcciones modulares transportables adaptadas a caniles para las Aduanas de Mendoza y San Juan"
+   ]
   },
   {
    "id": "l1jyyulf-1xh6g2v",
-   "objeto": "Obra: Nueva Terminal de Ómnibus, San Martín de los Andes (6.800 m² en dos plantas y subsuelo, intersección Ruta 48 y RN 40) - Programa de Desarrollo Urbano y Mejora del Hábitat",
    "registros": [
     {
      "tipo": "enviado",
@@ -896,15 +895,13 @@
      "via": "novedad"
     }
    ],
-   "licitacion": "Licitación Pública Nacional N° 08/2026",
    "actualizado": "2026-10-29T13:02:08.355Z",
-   "jurisdiccion": "Neuquén"
+   "licitacion": "Licitación Pública Nacional N° 08/2026",
+   "jurisdiccion": "Neuquén",
+   "objeto": "Obra: Nueva Terminal de Ómnibus, San Martín de los Andes (6.800 m² en dos plantas y subsuelo, intersección Ruta 48 y RN 40) - Programa de Desarrollo Urbano y Mejora del Hábitat"
   },
   {
    "id": "l1kyyimp-1983t7j",
-   "jurisdiccion": "Neuquén",
-   "actualizado": "2026-10-22T21:05:14.487Z",
-   "licitacion": "s/nro",
    "registros": [
     {
      "tipo": "enviado",
@@ -921,10 +918,17 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Construcción de 32 viviendas y un Centro Integral para adultos mayores en Plaza Huincul"
+   "jurisdiccion": "Neuquén",
+   "licitacion": "s/nro",
+   "objeto": "Construcción de 32 viviendas y un Centro Integral para adultos mayores en Plaza Huincul",
+   "actualizado": "2026-10-22T21:05:14.487Z"
   },
   {
    "id": "l1lybvlw-1xd42rc",
+   "jurisdiccion": "Neuquén",
+   "licitacion": "Licitación Pública N° 07/2026",
+   "actualizado": "2026-11-13T15:46:39.190Z",
+   "objeto": "Obra: Nuevo Natatorio Olímpico, Neuquén Capital - Plan 'Neuquén Vive'",
    "registros": [
     {
      "empresa": "Empresa Constructora Roque Mocciola S.A.",
@@ -940,18 +944,14 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ],
-   "jurisdiccion": "Neuquén",
-   "licitacion": "Licitación Pública N° 07/2026",
-   "objeto": "Obra: Nuevo Natatorio Olímpico, Neuquén Capital - Plan 'Neuquén Vive'",
-   "actualizado": "2026-11-13T15:46:39.190Z"
+   ]
   },
   {
    "id": "l1mbvhaa-19ygw0e",
    "objeto": "Construcción del Gasoducto Ruta 93/33 - Programa \"Gasoductos Para el Desarrollo\" Etapa N° 2.",
-   "jurisdiccion": "Santa Fe",
    "actualizado": "2026-11-25T21:01:42.716Z",
    "licitacion": "Licitación Pública N° 07/26",
+   "jurisdiccion": "Santa Fe",
    "registros": [
     {
      "empresa": "Tecsa S.A. - Aclade S.R.L. - UT",
@@ -985,6 +985,7 @@
   },
   {
    "id": "l1mixbq3-18fo8vj",
+   "jurisdiccion": "CABA",
    "registros": [
     {
      "empresa": "MIG S.A.",
@@ -994,13 +995,13 @@
      "via": "outlook"
     }
    ],
-   "jurisdiccion": "CABA",
+   "actualizado": "2026-11-18T20:48:36.834Z",
    "objeto": "Remodelación de consultorios externos y áreas complementarias en los Hospitales José T. Borda y Braulio A. Moyano",
-   "licitacion": "Licitación Obra Pública N° 43/DGACSA/26 (LP 401-0043-LPU26)",
-   "actualizado": "2026-11-18T20:48:36.834Z"
+   "licitacion": "Licitación Obra Pública N° 43/DGACSA/26 (LP 401-0043-LPU26)"
   },
   {
    "id": "l1nfibny-bm6lse",
+   "objeto": "Obras, mantenimiento y actualización de la red de comunicaciones para sistemas de tránsito en la Ciudad Autónoma de Buenos Aires",
    "actualizado": "2026-10-26T16:01:32.141Z",
    "jurisdiccion": "CABA",
    "registros": [
@@ -1012,13 +1013,12 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Obras, mantenimiento y actualización de la red de comunicaciones para sistemas de tránsito en la Ciudad Autónoma de Buenos Aires",
    "licitacion": "10241-0044-LPU26"
   },
   {
    "id": "l1nizzes-175xx0i",
-   "licitacion": "Licitación Pública Nacional e Internacional 504-0001-LPU26 — Etapa III, Tramo Mesopotámico",
-   "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Mesopotámico de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración, reparación, ampliación, conservación y ",
+   "jurisdiccion": "Nación",
+   "actualizado": "2026-10-13T15:25:50.869Z",
    "registros": [
     {
      "email": "rrhh@iebc.com.ar",
@@ -1030,15 +1030,14 @@
      "via": "novedad"
     }
    ],
-   "jurisdiccion": "Nación",
-   "actualizado": "2026-10-13T15:25:50.869Z"
+   "licitacion": "Licitación Pública Nacional e Internacional 504-0001-LPU26 — Etapa III, Tramo Mesopotámico",
+   "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Mesopotámico de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración, reparación, ampliación, conservación y "
   },
   {
    "id": "l1o8oefg-1fo1cqs",
-   "actualizado": "2026-10-30T15:34:41.788Z",
    "licitacion": "Expte. N° 0000066185",
-   "objeto": "Contratación de obra para la construcción del cuartel de bomberos del sitio CNA (Ley 26.566)",
    "jurisdiccion": "Buenos Aires",
+   "objeto": "Contratación de obra para la construcción del cuartel de bomberos del sitio CNA (Ley 26.566)",
    "registros": [
     {
      "empresa": "MECALL S.R.L.",
@@ -1047,22 +1046,21 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ]
+   ],
+   "actualizado": "2026-10-30T15:34:41.788Z"
   },
   {
    "id": "l1p0p34g-1j8f7cr",
-   "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 545/2026 (Expte. 125-161.766/16)",
+   "objeto": "Red de agua potable B° Jesucristo, Etapa I - Los Blancos (2.100 ml de cañería, cámaras y válvulas)",
    "actualizado": "2026-10-30T15:38:49.409Z",
    "jurisdiccion": "Salta",
-   "objeto": "Red de agua potable B° Jesucristo, Etapa I - Los Blancos (2.100 ml de cañería, cámaras y válvulas)",
+   "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 545/2026 (Expte. 125-161.766/16)",
    "registros": []
   },
   {
    "id": "l1p1c95s-18e5ngx",
-   "objeto": "Obra de caminería interna. Predio Victoria - Etapa 1 - Línea Mitre",
-   "jurisdiccion": "Nación",
    "licitacion": "Contratación Directa por Compulsa Abreviada N° 25/2026",
-   "actualizado": "2026-11-24T14:03:55.126Z",
+   "objeto": "Obra de caminería interna. Predio Victoria - Etapa 1 - Línea Mitre",
    "registros": [
     {
      "empresa": "PIUTERRA S.A.",
@@ -1071,14 +1069,13 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ]
+   ],
+   "jurisdiccion": "Nación",
+   "actualizado": "2026-11-24T14:03:55.126Z"
   },
   {
    "id": "l1paee0l-9sul7x",
    "licitacion": "Licitación Pública N° 02/2026",
-   "objeto": "Ampliación del Colector Pluvioaluvional del Oeste de la ciudad de Neuquén: tramos V, IV y III, obra de control y derivación hacia el Canal Solalique y un tramo del arroyo Durán entre la desembocadura ",
-   "actualizado": "2026-11-24T13:20:51.873Z",
-   "jurisdiccion": "Neuquén",
    "registros": [
     {
      "empresa": "DINALE S.A.",
@@ -1108,11 +1105,16 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ]
+   ],
+   "jurisdiccion": "Neuquén",
+   "actualizado": "2026-11-24T13:20:51.873Z",
+   "objeto": "Ampliación del Colector Pluvioaluvional del Oeste de la ciudad de Neuquén: tramos V, IV y III, obra de control y derivación hacia el Canal Solalique y un tramo del arroyo Durán entre la desembocadura "
   },
   {
    "id": "l1pl9mu0-5qem39",
+   "jurisdiccion": "CABA",
    "actualizado": "2026-10-29T19:48:47.150Z",
+   "objeto": "Renovación de unidades evaporadoras de aire acondicionado, servicio anual de mantenimiento del sistema de climatización y extracción de aire, y provisión e instalación de filtros, sedes Cerrito 760 y ",
    "registros": [
     {
      "empresa": "TECNARAN S.R.L.",
@@ -1122,21 +1124,20 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Renovación de unidades evaporadoras de aire acondicionado, servicio anual de mantenimiento del sistema de climatización y extracción de aire, y provisión e instalación de filtros, sedes Cerrito 760 y ",
-   "jurisdiccion": "CABA",
    "licitacion": "Licitación Pública N° 20/26 (Acta de Preadjudicación del 26/10/2026)"
   },
   {
    "id": "l1ppj7w0-182k3m8",
-   "jurisdiccion": "Tierra del Fuego",
-   "actualizado": "2026-10-30T15:52:48.558Z",
    "registros": [],
+   "licitacion": "Contratación Directa por Compulsa Abreviada N° 140/2026 (Expte. N° 75612/2026, RAF 560)",
+   "jurisdiccion": "Tierra del Fuego",
    "objeto": "Reparación y refacción de las instalaciones de Manejo del Fuego en Don Bosco N° 648",
-   "licitacion": "Contratación Directa por Compulsa Abreviada N° 140/2026 (Expte. N° 75612/2026, RAF 560)"
+   "actualizado": "2026-10-30T15:52:48.558Z"
   },
   {
    "id": "l1qcumif-988hmx",
-   "actualizado": "2026-10-22T21:02:40.224Z",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 4: Hospital General de Agudos Dra. Cecilia Grierson, Hospital Donación Francisco Santojanni, Hosp",
+   "jurisdiccion": "CABA",
    "registros": [
     {
      "empresa": "LA MANTOVANA DE SERVICIOS GENERALES S.A.",
@@ -1153,12 +1154,14 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 4: Hospital General de Agudos Dra. Cecilia Grierson, Hospital Donación Francisco Santojanni, Hosp",
-   "jurisdiccion": "CABA",
+   "actualizado": "2026-10-22T21:02:40.224Z",
    "licitacion": "Licitación Pública de Obra Pública N° 401-0055-LPU26 (Grupo N° 4)"
   },
   {
    "id": "l1r4tg9f-d3falv",
+   "jurisdiccion": "Buenos Aires",
+   "actualizado": "2026-10-28T20:42:58.477Z",
+   "licitacion": "LPI N° 1/25 (BID)",
    "registros": [
     {
      "empresa": "ELEPRINT S.A. - BRIALES S.A. - TPS CONSTRUCTORA S.A. Unión Transitoria",
@@ -1189,22 +1192,19 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Desagües pluviales en la Cuenca del Arroyo Duppy Etapa III - Partido de La Matanza",
-   "licitacion": "LPI N° 1/25 (BID)",
-   "actualizado": "2026-10-28T20:42:58.477Z",
-   "jurisdiccion": "Buenos Aires"
+   "objeto": "Desagües pluviales en la Cuenca del Arroyo Duppy Etapa III - Partido de La Matanza"
   },
   {
    "id": "l1sp1968-s55y7v",
-   "actualizado": "2026-10-30T15:39:02.098Z",
-   "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 557/2026",
+   "objeto": "Construcción de tinglado parabólico - Escuela N° 4.708, paraje San Marcos",
    "registros": [],
-   "jurisdiccion": "Salta",
-   "objeto": "Construcción de tinglado parabólico - Escuela N° 4.708, paraje San Marcos"
+   "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 557/2026",
+   "actualizado": "2026-10-30T15:39:02.098Z",
+   "jurisdiccion": "Salta"
   },
   {
    "id": "l1u5l3bc-dfbtla",
-   "licitacion": "Licitación Pública N° 27/2026 (DPA)",
+   "jurisdiccion": "Río Negro",
    "registros": [
     {
      "empresa": "ECOSUR BAHIA S.A.",
@@ -1221,21 +1221,24 @@
      "via": "novedad"
     }
    ],
+   "objeto": "Reparación, mantenimiento y obras de mejoramiento de los acueductos de los arroyos Los Berros y La Ventana (agua para MCC Minera Sierra Grande, Sierra Grande y Playas Doradas)",
    "actualizado": "2026-10-28T20:57:52.464Z",
-   "jurisdiccion": "Río Negro",
-   "objeto": "Reparación, mantenimiento y obras de mejoramiento de los acueductos de los arroyos Los Berros y La Ventana (agua para MCC Minera Sierra Grande, Sierra Grande y Playas Doradas)"
+   "licitacion": "Licitación Pública N° 27/2026 (DPA)"
   },
   {
    "id": "l1ucj02n-xreatm",
-   "objeto": "Iluminación sobre RN N° 34 y acceso a la localidad de Lumbreras (1.500 m de línea aérea, 43 columnas LED)",
-   "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 551/2026",
-   "actualizado": "2026-10-30T15:38:56.359Z",
    "jurisdiccion": "Salta",
-   "registros": []
+   "registros": [],
+   "actualizado": "2026-10-30T15:38:56.359Z",
+   "objeto": "Iluminación sobre RN N° 34 y acceso a la localidad de Lumbreras (1.500 m de línea aérea, 43 columnas LED)",
+   "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 551/2026"
   },
   {
    "id": "l1uct6y-1mcz2as",
    "actualizado": "2026-10-22T21:02:37.783Z",
+   "jurisdiccion": "Córdoba",
+   "licitacion": "Licitación Pública Digital N° 2026/000103 (Expte. 0045-027796/2026)",
+   "objeto": "Puente sobre Río Panaholma en la localidad de San Lorenzo - Dpto. San Alberto",
    "registros": [
     {
      "empresa": "Paschini S.A.",
@@ -1258,14 +1261,10 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "jurisdiccion": "Córdoba",
-   "licitacion": "Licitación Pública Digital N° 2026/000103 (Expte. 0045-027796/2026)",
-   "objeto": "Puente sobre Río Panaholma en la localidad de San Lorenzo - Dpto. San Alberto"
+   ]
   },
   {
    "id": "l1uei566-1h5kp36",
-   "licitacion": "Licitación Obra Pública N° 46/DGACSA/26 (LP 401-0046-LPU26)",
    "actualizado": "2026-11-16T18:57:17.432Z",
    "objeto": "Remodelación integral de consultorios externos en el Pabellón Peralta Ramos y conector entre los Pabellones Cobo y Olivera, Hospital General de Agudos Bernardino Rivadavia",
    "registros": [
@@ -1291,12 +1290,12 @@
      "via": "outlook"
     }
    ],
-   "jurisdiccion": "CABA"
+   "jurisdiccion": "CABA",
+   "licitacion": "Licitación Obra Pública N° 46/DGACSA/26 (LP 401-0046-LPU26)"
   },
   {
    "id": "l1uf8cdc-1ovw33g",
-   "licitacion": "Licitación Pública N° 47/2026",
-   "jurisdiccion": "Entre Ríos",
+   "actualizado": "2026-10-26T17:45:28.742Z",
    "registros": [
     {
      "tipo": "enviado",
@@ -1306,15 +1305,15 @@
      "empresa": "VITSA Soluciones Ambientales S.A."
     }
    ],
-   "actualizado": "2026-10-26T17:45:28.742Z",
-   "objeto": "Servicio de recolección domiciliaria de residuos sólidos urbanos en ocho zonas operativas, más el sector Pampa Soler (contrato por 4 años)"
+   "objeto": "Servicio de recolección domiciliaria de residuos sólidos urbanos en ocho zonas operativas, más el sector Pampa Soler (contrato por 4 años)",
+   "jurisdiccion": "Entre Ríos",
+   "licitacion": "Licitación Pública N° 47/2026"
   },
   {
    "id": "l1vj9fdo-1hp9k8l",
-   "objeto": "Correctivos edificio operativo, sobretecho, cañeros y alimentación radar - Aeropuerto de Posadas",
-   "jurisdiccion": "Nación",
-   "actualizado": "2026-10-29T13:07:16.106Z",
    "licitacion": "Licitación Pública (Modo IV) 10/2026",
+   "jurisdiccion": "Nación",
+   "objeto": "Correctivos edificio operativo, sobretecho, cañeros y alimentación radar - Aeropuerto de Posadas",
    "registros": [
     {
      "empresa": "EMSETEC S.R.L.",
@@ -1330,11 +1329,11 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ]
+   ],
+   "actualizado": "2026-10-29T13:07:16.106Z"
   },
   {
    "id": "l1vrkjv4-qg5v4c",
-   "jurisdiccion": "Buenos Aires",
    "licitacion": "Licitación Pública N° 24/2026",
    "registros": [
     {
@@ -1346,13 +1345,11 @@
     }
    ],
    "objeto": "Construcción del paso bajo nivel en el cruce de la calle General Otero con las vías del Ferrocarril General Roca, Villa Domínico",
+   "jurisdiccion": "Buenos Aires",
    "actualizado": "2026-10-09T19:44:51.605Z"
   },
   {
    "id": "l1wusyme-dikxyo",
-   "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Centro de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración, reparación, ampliación, conservación y manten",
-   "jurisdiccion": "Nación",
-   "actualizado": "2026-10-13T15:15:32.730Z",
    "licitacion": "Licitación Pública Nacional e Internacional 504-0001-LPU26 — Etapa III, Tramo Centro",
    "registros": [
     {
@@ -1364,11 +1361,17 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ]
+   ],
+   "actualizado": "2026-10-13T15:15:32.730Z",
+   "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Centro de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración, reparación, ampliación, conservación y manten",
+   "jurisdiccion": "Nación"
   },
   {
    "id": "l1x9ik4f-1118n9p",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 6: Hospital de Odontología B. Quinquela Martín, Hospital de Pediatría Dr. Pedro de Elizalde, Hosp",
+   "licitacion": "Licitación Pública de Obra Pública N° 401-0057-LPU26 (Grupo N° 6)",
    "actualizado": "2026-10-22T21:02:18.018Z",
+   "jurisdiccion": "CABA",
    "registros": [
     {
      "empresa": "La Mantovana de Servicios Generales S.A.",
@@ -1384,16 +1387,12 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "licitacion": "Licitación Pública de Obra Pública N° 401-0057-LPU26 (Grupo N° 6)",
-   "jurisdiccion": "CABA",
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 6: Hospital de Odontología B. Quinquela Martín, Hospital de Pediatría Dr. Pedro de Elizalde, Hosp"
+   ]
   },
   {
    "id": "l1xricj6-f2dz3m",
    "jurisdiccion": "CABA",
    "actualizado": "2026-10-26T17:45:29.640Z",
-   "licitacion": "Licitación Pública Nacional N° 258/2025",
    "objeto": "Puesta en valor de las estaciones Sáenz Peña, Alberti y Pasco (Línea A), de la estación Dorrego (Línea B) y obras complementarias en la estación Pueyrredón (Línea B) de la Red de Subterráneos de Bueno",
    "registros": [
     {
@@ -1403,14 +1402,14 @@
      "via": "outlook",
      "email": "administracion@algierisa.com"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública Nacional N° 258/2025"
   },
   {
    "id": "l1y7sd2o-14gd1ag",
    "licitacion": "Licitación Pública N° 12/26 (segundo llamado)",
    "objeto": "Optimización del Sistema de Agua Potable de Sierra Grande (nuevas cisternas, refuerzo de red y renovación de cañerías; incluye Playas Doradas)",
    "actualizado": "2026-10-26T17:45:37.240Z",
-   "jurisdiccion": "Río Negro",
    "registros": [
     {
      "empresa": "ECOSUR BAHÍA S.A.",
@@ -1419,10 +1418,12 @@
      "email": "administracion@ecosurbahia.com.ar",
      "via": "outlook"
     }
-   ]
+   ],
+   "jurisdiccion": "Río Negro"
   },
   {
    "id": "l1y892lm-t6bm5g",
+   "actualizado": "2026-10-22T21:03:02.754Z",
    "registros": [
     {
      "empresa": "Eco Sur Bahía S.A.",
@@ -1446,14 +1447,14 @@
      "via": "novedad"
     }
    ],
-   "actualizado": "2026-10-22T21:03:02.754Z",
-   "licitacion": "Licitación Pública N° 005/2026 (ADUS)",
    "jurisdiccion": "Neuquén",
+   "licitacion": "Licitación Pública N° 005/2026 (ADUS)",
    "objeto": "Construcción de 24 unidades habitacionales (23 estándar + 1 adaptada para movilidad reducida) de 65 m² y dos dormitorios, con conexiones domiciliarias, en la Manzana 505a de Plaza Huincul"
   },
   {
    "id": "l1yasjw4-vlm0wg",
    "jurisdiccion": "Entre Ríos",
+   "actualizado": "2026-10-22T21:05:15.351Z",
    "registros": [
     {
      "via": "novedad",
@@ -1471,11 +1472,11 @@
     }
    ],
    "licitacion": "s/nro",
-   "actualizado": "2026-10-22T21:05:15.351Z",
    "objeto": "Pavimentación de calles Laprida (entre Italia y Sara Neira) y Mario Gatto (entre Laprida y Monseñor Tavella): renovación de cañerías de agua, red colectora cloacal con conexiones, base de suelo cement"
   },
   {
    "id": "l25d2dl-d66vsl",
+   "actualizado": "2026-10-26T17:45:35.926Z",
    "registros": [
     {
      "via": "outlook",
@@ -1485,17 +1486,15 @@
      "tipo": "enviado"
     }
    ],
-   "actualizado": "2026-10-26T17:45:35.926Z",
    "objeto": "Refacciones red de gas Anexo 2 y comunicaciones Servicio Penitenciario - Ushuaia",
-   "jurisdiccion": "Tierra del Fuego",
-   "licitacion": "Contratación Directa N° 07/2026"
+   "licitacion": "Contratación Directa N° 07/2026",
+   "jurisdiccion": "Tierra del Fuego"
   },
   {
    "id": "l2fbuyj-14k6c8",
+   "jurisdiccion": "Río Negro",
    "licitacion": "Licitación Pública N° 08/2026",
    "objeto": "Construcción Unidad de Servicio Penitenciario - Anexo Cipolletti",
-   "actualizado": "2026-10-22T21:03:22.676Z",
-   "jurisdiccion": "Río Negro",
    "registros": [
     {
      "empresa": "Saycon S.R.L.",
@@ -1504,12 +1503,15 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ]
+   ],
+   "actualizado": "2026-10-22T21:03:22.676Z"
   },
   {
    "id": "l2o8wm9-oqhpwt",
-   "jurisdiccion": "La Pampa",
    "actualizado": "2026-10-22T21:04:23.844Z",
+   "jurisdiccion": "La Pampa",
+   "objeto": "Construcción del nuevo edificio de atención al público y oficinas administrativas del Servicio Eléctrico (1.928,26 m² en tres niveles)",
+   "licitacion": "Licitación Privada N° 1839/2025",
    "registros": [
     {
      "empresa": "IACO",
@@ -1518,20 +1520,21 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "objeto": "Construcción del nuevo edificio de atención al público y oficinas administrativas del Servicio Eléctrico (1.928,26 m² en tres niveles)",
-   "licitacion": "Licitación Privada N° 1839/2025"
+   ]
   },
   {
    "id": "l2xxfjr-16ehes1",
-   "objeto": "Puesta en valor Plaza Gral. Güemes, B° El Cruce, 1ª Etapa",
    "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 546/2026 (Expte. 384-141.956/26)",
    "actualizado": "2026-10-30T15:38:53.440Z",
+   "registros": [],
    "jurisdiccion": "Salta",
-   "registros": []
+   "objeto": "Puesta en valor Plaza Gral. Güemes, B° El Cruce, 1ª Etapa"
   },
   {
    "id": "l3337hh-103gyzt",
+   "licitacion": "Licitación Pública N° 25/26 (DPA)",
+   "actualizado": "2026-10-22T21:03:53.750Z",
+   "jurisdiccion": "Río Negro",
    "objeto": "Ampliación y refuerzo del sistema de agua potable de Villa Arelauquen y Los Coihues: cisterna de hormigón armado de 150 m³ en Los Coihues, acueducto a gravedad de PEAD 110 mm de 1.300 metros, nueva ci",
    "registros": [
     {
@@ -1541,14 +1544,12 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "licitacion": "Licitación Pública N° 25/26 (DPA)",
-   "actualizado": "2026-10-22T21:03:53.750Z",
-   "jurisdiccion": "Río Negro"
+   ]
   },
   {
    "id": "l335vpg-15scuw",
    "actualizado": "2026-10-22T21:02:28.893Z",
+   "objeto": "Refacción en Escuela N° 65 'Almirante Brown', Concordia",
    "jurisdiccion": "Entre Ríos",
    "registros": [
     {
@@ -1559,13 +1560,11 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Refacción en Escuela N° 65 'Almirante Brown', Concordia",
    "licitacion": "Licitación Pública N° 11-2026"
   },
   {
    "id": "l3icid1-q9v7oh",
-   "licitacion": "Licitación Pública N° 1028/2026",
-   "objeto": "Construcción Costanera Centro de General Alvear, ribera del río Atuel: parque aéreo de aventura, paradores comerciales, SUM, infraestructura de servicios, calzadas, veredas, ciclovías, sector de turis",
+   "jurisdiccion": "Mendoza",
    "registros": [
     {
      "email": "contacto@constructorasanguillermo.com.ar",
@@ -1575,14 +1574,14 @@
      "via": "outlook"
     }
    ],
-   "jurisdiccion": "Mendoza",
-   "actualizado": "2026-10-13T18:11:34.456Z"
+   "actualizado": "2026-10-13T18:11:34.456Z",
+   "objeto": "Construcción Costanera Centro de General Alvear, ribera del río Atuel: parque aéreo de aventura, paradores comerciales, SUM, infraestructura de servicios, calzadas, veredas, ciclovías, sector de turis",
+   "licitacion": "Licitación Pública N° 1028/2026"
   },
   {
    "id": "l3oijpe-14g51og",
-   "jurisdiccion": "Salta",
-   "licitacion": "Contratación Abreviada por emergencia (art. 15 inc. i Ley 8.072) - Expte. N° 28771/2026",
    "actualizado": "2026-10-26T17:45:30.492Z",
+   "licitacion": "Contratación Abreviada por emergencia (art. 15 inc. i Ley 8.072) - Expte. N° 28771/2026",
    "registros": [
     {
      "email": "info@garinjpc.com.ar",
@@ -1592,10 +1591,14 @@
      "fecha": "2026-10-26"
     }
    ],
-   "objeto": "Tareas de protección y acondicionamiento por Fenómeno El Niño 2026"
+   "objeto": "Tareas de protección y acondicionamiento por Fenómeno El Niño 2026",
+   "jurisdiccion": "Salta"
   },
   {
    "id": "l3soxqm-1ah8ioe",
+   "licitacion": "Licitación Obra Pública N° 29/DGACSA/26 (LP 401-0029-LPU26)",
+   "objeto": "Nuevo edificio de consultorios externos, remodelación de pabellones C y D y obras complementarias",
+   "jurisdiccion": "CABA",
    "registros": [
     {
      "empresa": "TEXIMCO S.A.",
@@ -1605,17 +1608,10 @@
      "via": "outlook"
     }
    ],
-   "objeto": "Nuevo edificio de consultorios externos, remodelación de pabellones C y D y obras complementarias",
-   "licitacion": "Licitación Obra Pública N° 29/DGACSA/26 (LP 401-0029-LPU26)",
-   "jurisdiccion": "CABA",
    "actualizado": "2026-11-24T14:02:26.125Z"
   },
   {
    "id": "l4b9116-lmyxss",
-   "jurisdiccion": "Nación",
-   "actualizado": "2026-11-11T19:07:45.727Z",
-   "objeto": "Venta del 90% del paquete accionario de Agua y Saneamientos Argentinos S.A. (AySA), con obligaciones de inversión en infraestructura de agua potable y saneamiento para CABA y 26 municipios del AMBA",
-   "licitacion": "Licitación Pública Nacional e Internacional de Etapa Múltiple 504/2-0003-LPU26 (Ley 27.742 y Ley 23.696)",
    "registros": [
     {
      "empresa": "Consorcio Roggio Roas / Hidrosan Capital / Aguas del Plata Participaciones / Benito Roggio e Hijos / Central Buen Ayre",
@@ -1624,12 +1620,14 @@
      "tipo": "abierto",
      "via": "outlook"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública Nacional e Internacional de Etapa Múltiple 504/2-0003-LPU26 (Ley 27.742 y Ley 23.696)",
+   "actualizado": "2026-11-11T19:07:45.727Z",
+   "jurisdiccion": "Nación",
+   "objeto": "Venta del 90% del paquete accionario de Agua y Saneamientos Argentinos S.A. (AySA), con obligaciones de inversión en infraestructura de agua potable y saneamiento para CABA y 26 municipios del AMBA"
   },
   {
    "id": "l5f51un-1ggcdz9",
-   "jurisdiccion": "CABA",
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 2: Hospital de Gastroenterología Dr. Carlos B. Udaondo, Hospital de Infecciosas Francisco Muñiz, ",
    "registros": [
     {
      "empresa": "MIG S.A.",
@@ -1646,11 +1644,17 @@
      "via": "novedad"
     }
    ],
+   "jurisdiccion": "CABA",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 2: Hospital de Gastroenterología Dr. Carlos B. Udaondo, Hospital de Infecciosas Francisco Muñiz, ",
    "actualizado": "2026-10-22T21:02:49.098Z",
    "licitacion": "Licitación Pública de Obra Pública N° 401-0053-LPU26 (Grupo N° 2)"
   },
   {
    "id": "l6gmmue-adn6fi",
+   "licitacion": "Contratación Abreviada por emergencia (art. 15 inc. i Ley 8.072) - Expte. 28723/2026",
+   "jurisdiccion": "Salta",
+   "actualizado": "2026-10-26T17:45:31.493Z",
+   "objeto": "Limpieza y recuperación del Pozo N° 2 de Seclantás, con destino a Cafayate",
    "registros": [
     {
      "fecha": "2026-10-26",
@@ -1659,18 +1663,13 @@
      "email": "saltaperforaciones@saltaperforaciones.com.ar",
      "via": "outlook"
     }
-   ],
-   "licitacion": "Contratación Abreviada por emergencia (art. 15 inc. i Ley 8.072) - Expte. 28723/2026",
-   "actualizado": "2026-10-26T17:45:31.493Z",
-   "objeto": "Limpieza y recuperación del Pozo N° 2 de Seclantás, con destino a Cafayate",
-   "jurisdiccion": "Salta"
+   ]
   },
   {
    "id": "l6npviq-1a5o468",
-   "licitacion": "Contratación Directa por Compulsa Abreviada N° 25/2026",
+   "jurisdiccion": "Nación",
    "actualizado": "2026-10-26T17:45:27.856Z",
    "objeto": "Caminería interna, Predio Victoria, Etapa 1, Línea Mitre",
-   "jurisdiccion": "Nación",
    "registros": [
     {
      "fecha": "2026-10-26",
@@ -1679,14 +1678,13 @@
      "email": "ingenieria@piuterra.com.ar",
      "via": "outlook"
     }
-   ]
+   ],
+   "licitacion": "Contratación Directa por Compulsa Abreviada N° 25/2026"
   },
   {
    "id": "l7ct830-1no4yjp",
-   "actualizado": "2026-11-24T14:17:52.060Z",
-   "licitacion": "Licitación Pública N° 13/2026 (Res. 743-MIAYE-26)",
-   "objeto": "Construcción de playón polideportivo cubierto en la Escuela Vélez Sarsfield (Iglesia)",
    "jurisdiccion": "San Juan",
+   "licitacion": "Licitación Pública N° 13/2026 (Res. 743-MIAYE-26)",
    "registros": [
     {
      "empresa": "Terusi Construcciones S.A.",
@@ -1695,12 +1693,13 @@
      "tipo": "abierto",
      "via": "outlook"
     }
-   ]
+   ],
+   "objeto": "Construcción de playón polideportivo cubierto en la Escuela Vélez Sarsfield (Iglesia)",
+   "actualizado": "2026-11-24T14:17:52.060Z"
   },
   {
    "id": "l7dff7348-42944d",
-   "actualizado": "2026-11-05T20:42:54.019Z",
-   "objeto": "Construcción Gasoducto Ruta 14-17 (Gasoductos para el Desarrollo, Etapa 2): ~31 km de gasoducto troncal, listo para funcionar",
+   "jurisdiccion": "Santa Fe",
    "registros": [
     {
      "empresa": "CONSTRUCCIONES TRES S.R.L. - SOL INGENIERÍA S.R.L. U.T.",
@@ -1710,11 +1709,15 @@
      "via": "outlook"
     }
    ],
+   "objeto": "Construcción Gasoducto Ruta 14-17 (Gasoductos para el Desarrollo, Etapa 2): ~31 km de gasoducto troncal, listo para funcionar",
    "licitacion": "Licitación Pública N° 03/26",
-   "jurisdiccion": "Santa Fe"
+   "actualizado": "2026-11-05T20:42:54.019Z"
   },
   {
    "id": "l7mf48-87mgdj",
+   "actualizado": "2026-11-24T13:22:19.889Z",
+   "jurisdiccion": "CABA",
+   "licitacion": "Licitación Pública N° 14/IVC/26 (Acta de Preadjudicación N° 14/26)",
    "registros": [
     {
      "empresa": "BENCEN S.A.",
@@ -1724,15 +1727,12 @@
      "via": "outlook"
     }
    ],
-   "objeto": "Servicio Integral de Redes Eléctricas y Prevención de Emergencias en Áreas de Integración Urbana de la CABA",
-   "jurisdiccion": "CABA",
-   "actualizado": "2026-11-24T13:22:19.889Z",
-   "licitacion": "Licitación Pública N° 14/IVC/26 (Acta de Preadjudicación N° 14/26)"
+   "objeto": "Servicio Integral de Redes Eléctricas y Prevención de Emergencias en Áreas de Integración Urbana de la CABA"
   },
   {
    "id": "l7n4ibj-h37w41",
+   "licitacion": "Licitación Pública N° 02/2026",
    "objeto": "Parque Solar Comunitario Híbrido Iglesia: parque fotovoltaico de 10 MWp con almacenamiento por baterías (BESS) de 30 MWh",
-   "actualizado": "2026-11-16T18:50:50.103Z",
    "registros": [
     {
      "empresa": "UT Faradio S.A.S. - Kioshi S.A. (en formación)",
@@ -1763,12 +1763,15 @@
      "via": "outlook"
     }
    ],
-   "licitacion": "Licitación Pública N° 02/2026",
-   "jurisdiccion": "San Juan"
+   "jurisdiccion": "San Juan",
+   "actualizado": "2026-11-16T18:50:50.103Z"
   },
   {
    "id": "l7p8x2k-1ke4ptq",
+   "jurisdiccion": "San Juan",
    "actualizado": "2026-10-22T21:04:12.722Z",
+   "licitacion": "Licitación Pública N° 02/2026",
+   "objeto": "Obra de Readecuación Funcional de las Oficinas para el Personal Técnico del E.P.R.E. - Etapa I (refacciones última planta, Mendoza 50 Sur)",
    "registros": [
     {
      "empresa": "Terusi Construcciones S.A.",
@@ -1777,16 +1780,11 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "licitacion": "Licitación Pública N° 02/2026",
-   "objeto": "Obra de Readecuación Funcional de las Oficinas para el Personal Técnico del E.P.R.E. - Etapa I (refacciones última planta, Mendoza 50 Sur)",
-   "jurisdiccion": "San Juan"
+   ]
   },
   {
    "id": "l889d04-1mm1971",
    "actualizado": "2026-11-16T19:05:04.191Z",
-   "licitacion": "Licitación Pública N° 33/2026 (EX-2025-23052987-GDEBA-DPTLMIYSPGP)",
-   "jurisdiccion": "Buenos Aires",
    "registros": [
     {
      "empresa": "BRICONS S.A.I.C.F.I.",
@@ -1796,13 +1794,12 @@
      "via": "outlook"
     }
    ],
-   "objeto": "Construcción Microestadio Municipal - Municipio de Pila"
+   "jurisdiccion": "Buenos Aires",
+   "objeto": "Construcción Microestadio Municipal - Municipio de Pila",
+   "licitacion": "Licitación Pública N° 33/2026 (EX-2025-23052987-GDEBA-DPTLMIYSPGP)"
   },
   {
    "id": "l8uubzh-7n2m87",
-   "objeto": "Colector Norte Olavarría",
-   "actualizado": "2026-11-24T13:43:03.968Z",
-   "licitacion": "Licitación Pública N° 21/2026",
    "registros": [
     {
      "empresa": "TECMA S.A.",
@@ -1819,14 +1816,15 @@
      "via": "outlook"
     }
    ],
-   "jurisdiccion": "Buenos Aires"
+   "actualizado": "2026-11-24T13:43:03.968Z",
+   "jurisdiccion": "Buenos Aires",
+   "objeto": "Colector Norte Olavarría",
+   "licitacion": "Licitación Pública N° 21/2026"
   },
   {
    "id": "l9hikr7-1ee5m7f",
-   "actualizado": "2026-11-18T20:24:20.005Z",
    "objeto": "Restitución del Río San Juan y obras complementarias del Proyecto Hidroenergético El Tambolar",
-   "licitacion": "Licitación Pública N° 03/26",
-   "jurisdiccion": "San Juan",
+   "actualizado": "2026-11-18T20:24:20.005Z",
    "registros": [
     {
      "email": "info@terusisa.com.ar",
@@ -1849,12 +1847,15 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública N° 03/26",
+   "jurisdiccion": "San Juan"
   },
   {
    "id": "l9iz732-1bwy1g",
+   "objeto": "Construcción del Muelle Militar de la Base Naval Integrada Ushuaia",
+   "jurisdiccion": "Nación",
    "licitacion": "Licitación Pública 38-0493-LPU26 (0493/2026)",
-   "actualizado": "2026-11-24T13:01:19.788Z",
    "registros": [
     {
      "empresa": "CONCRET NOR S.A.",
@@ -1871,14 +1872,12 @@
      "via": "outlook"
     }
    ],
-   "objeto": "Construcción del Muelle Militar de la Base Naval Integrada Ushuaia",
-   "jurisdiccion": "Nación"
+   "actualizado": "2026-11-24T13:01:19.788Z"
   },
   {
    "id": "la8ycv3-nq54mf",
    "licitacion": "Licitación Pública N° 401-0003-LPU26",
    "objeto": "Ampliación de consultorios externos, laboratorio central y finalización del servicio de imágenes",
-   "jurisdiccion": "CABA",
    "registros": [
     {
      "empresa": "BLUE STEEL S.A.",
@@ -1888,10 +1887,14 @@
      "via": "outlook"
     }
    ],
+   "jurisdiccion": "CABA",
    "actualizado": "2026-11-16T18:53:53.232Z"
   },
   {
    "id": "lavbvln-1yqj3zp",
+   "jurisdiccion": "Mendoza",
+   "actualizado": "2026-10-22T21:02:56.480Z",
+   "licitacion": "s/nro",
    "registros": [
     {
      "empresa": "Arener Ingeniería",
@@ -1915,15 +1918,10 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Restauración y puesta en valor del Solar Histórico Hacienda del Libertador, 1ª etapa",
-   "jurisdiccion": "Mendoza",
-   "actualizado": "2026-10-22T21:02:56.480Z",
-   "licitacion": "s/nro"
+   "objeto": "Restauración y puesta en valor del Solar Histórico Hacienda del Libertador, 1ª etapa"
   },
   {
    "id": "lc910js-1etaidi",
-   "actualizado": "2026-10-22T21:02:06.804Z",
-   "licitacion": "Licitación Pública N° 4/2026 (ARSA) - segundo llamado",
    "registros": [
     {
      "empresa": "Arideros S.R.L.",
@@ -1933,15 +1931,13 @@
      "via": "novedad"
     }
    ],
+   "licitacion": "Licitación Pública N° 4/2026 (ARSA) - segundo llamado",
    "objeto": "Refuerzo y mejora del funcionamiento de la red de distribución de agua potable Área Centro, calle Alem entre Mengelle y Córdoba, Cipolletti",
-   "jurisdiccion": "Río Negro"
+   "jurisdiccion": "Río Negro",
+   "actualizado": "2026-10-22T21:02:06.804Z"
   },
   {
    "id": "lcxkbgq-vu8ba0",
-   "licitacion": "Licitación Pública Nacional N° 01/26 (STEP AR-UCEPO-554986-CW-RFB)",
-   "actualizado": "2026-10-26T17:45:37.736Z",
-   "objeto": "Recuperación Urbana - Parque Ribereño - Partido de Berazategui - Proyecto de Apoyo a la Gestión Integral de la Cuenca del Río Salado, Componente 4",
-   "jurisdiccion": "Buenos Aires",
    "registros": [
     {
      "email": "administracion@kavos.com.ar",
@@ -1950,14 +1946,14 @@
      "tipo": "enviado",
      "fecha": "2026-10-26"
     }
-   ]
+   ],
+   "jurisdiccion": "Buenos Aires",
+   "actualizado": "2026-10-26T17:45:37.736Z",
+   "licitacion": "Licitación Pública Nacional N° 01/26 (STEP AR-UCEPO-554986-CW-RFB)",
+   "objeto": "Recuperación Urbana - Parque Ribereño - Partido de Berazategui - Proyecto de Apoyo a la Gestión Integral de la Cuenca del Río Salado, Componente 4"
   },
   {
    "id": "ldeyzdk-1jpiwp0",
-   "actualizado": "2026-10-29T13:01:21.218Z",
-   "licitacion": "Licitación Pública Nacional 10/26",
-   "objeto": "Pavimentación Callejones de Gingins y Torres, San Martín de los Andes - obra que comprende la pavimentación de dos callejones que integran el acceso alternativo norte a la ciudad",
-   "jurisdiccion": "Neuquén",
    "registros": [
     {
      "empresa": "Pose S.A. - Briales S.A. UTE",
@@ -1973,14 +1969,18 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública Nacional 10/26",
+   "objeto": "Pavimentación Callejones de Gingins y Torres, San Martín de los Andes - obra que comprende la pavimentación de dos callejones que integran el acceso alternativo norte a la ciudad",
+   "jurisdiccion": "Neuquén",
+   "actualizado": "2026-10-29T13:01:21.218Z"
   },
   {
    "id": "ldh8oun-1bold7v",
    "licitacion": "Licitación Pública (Modo IV) 12/2026 (SOLPED 11.000.052)",
    "actualizado": "2026-11-24T13:16:20.514Z",
-   "jurisdiccion": "Nación",
    "objeto": "Ampliación y remodelación de la torre de control del Aeropuerto de San Fernando",
+   "jurisdiccion": "Nación",
    "registros": [
     {
      "empresa": "EMSETEC S.R.L.",
@@ -2000,7 +2000,7 @@
   },
   {
    "id": "ldl1use-1ioibzg",
-   "jurisdiccion": "Entre Ríos",
+   "licitacion": "Licitación Pública N° 12-2026",
    "registros": [
     {
      "empresa": "JCB Construcciones S.A.",
@@ -2031,15 +2031,12 @@
      "via": "novedad"
     }
    ],
-   "licitacion": "Licitación Pública N° 12-2026",
+   "objeto": "Recambio de cubierta y reparaciones en Escuela N° 92 'Congreso de Tucumán', Concepción del Uruguay",
    "actualizado": "2026-10-22T21:02:24.614Z",
-   "objeto": "Recambio de cubierta y reparaciones en Escuela N° 92 'Congreso de Tucumán', Concepción del Uruguay"
+   "jurisdiccion": "Entre Ríos"
   },
   {
    "id": "ldrlxvc-1j5hriq",
-   "licitacion": "Licitación Pública N° 27473/2026",
-   "actualizado": "2026-10-22T21:03:30.808Z",
-   "jurisdiccion": "Santa Fe",
    "objeto": "Pavimento a nivel definitivo Barrio Unión, Etapa 1 (34 cuadras)",
    "registros": [
     {
@@ -2098,10 +2095,14 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública N° 27473/2026",
+   "actualizado": "2026-10-22T21:03:30.808Z",
+   "jurisdiccion": "Santa Fe"
   },
   {
    "id": "lew7q6p-60srih",
+   "jurisdiccion": "Nación",
    "licitacion": "Licitación Pública Nacional 14/2026 (46-0014-LPU26) - EX-2026-24023783-APN-LYC#DNV",
    "actualizado": "2026-10-22T21:03:21.184Z",
    "objeto": "Sistema C.Re.Ma. 2022 - Malla 304: obras de recuperación y mantenimiento en las Rutas Nacionales N° 38 y N° 79, provincia de La Rioja",
@@ -2134,12 +2135,10 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "jurisdiccion": "Nación"
+   ]
   },
   {
    "id": "lflzcc-llg6q",
-   "actualizado": "2026-11-16T19:02:16.911Z",
    "registros": [
     {
      "empresa": "Guigivan SRL",
@@ -2149,20 +2148,25 @@
      "via": "outlook"
     }
    ],
+   "jurisdiccion": "Buenos Aires",
    "licitacion": "Licitación Pública N° 26/2026",
-   "objeto": "Red cloacal Barrio Hipólito Yrigoyen - Etapa II",
-   "jurisdiccion": "Buenos Aires"
+   "actualizado": "2026-11-16T19:02:16.911Z",
+   "objeto": "Red cloacal Barrio Hipólito Yrigoyen - Etapa II"
   },
   {
    "id": "lg1d6o4-vyod6s",
-   "objeto": "Construcción de 2 aulas - Escuela N° 4.332, anexo Pin Huet",
    "actualizado": "2026-10-30T15:38:59.727Z",
    "licitacion": "Contratación Abreviada art. 15 inc. a) Ley 8.072 - Resolución SOP N° 553/2026",
    "registros": [],
-   "jurisdiccion": "Salta"
+   "jurisdiccion": "Salta",
+   "objeto": "Construcción de 2 aulas - Escuela N° 4.332, anexo Pin Huet"
   },
   {
    "id": "lg3uszl-wccmif",
+   "objeto": "Reemplazo del colector cloacal de calle Naciones Unidas, zona norte de Cipolletti: 240 metros de cañería nueva, demolición y reconstrucción de pavimento, cuatro bocas de registro, empalmes con cámaras",
+   "jurisdiccion": "Río Negro",
+   "actualizado": "2026-10-22T21:04:10.138Z",
+   "licitacion": "Licitación Pública N° 1/26 (ARSA)",
    "registros": [
     {
      "empresa": "Arideros S.R.L.",
@@ -2171,18 +2175,11 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "actualizado": "2026-10-22T21:04:10.138Z",
-   "jurisdiccion": "Río Negro",
-   "objeto": "Reemplazo del colector cloacal de calle Naciones Unidas, zona norte de Cipolletti: 240 metros de cañería nueva, demolición y reconstrucción de pavimento, cuatro bocas de registro, empalmes con cámaras",
-   "licitacion": "Licitación Pública N° 1/26 (ARSA)"
+   ]
   },
   {
    "id": "lhdlkwe-1n9ljtg",
-   "licitacion": "Licitación Pública N° 03/2026 (SDO N° 3/2026)",
-   "objeto": "Consolidación Parque Urbano León Gallo (incluye vestuarios y Mercado Bonaerense)",
    "actualizado": "2026-10-26T17:45:30.054Z",
-   "jurisdiccion": "Buenos Aires",
    "registros": [
     {
      "empresa": "POSE S.A.",
@@ -2191,12 +2188,17 @@
      "tipo": "enviado",
      "fecha": "2026-10-26"
     }
-   ]
+   ],
+   "objeto": "Consolidación Parque Urbano León Gallo (incluye vestuarios y Mercado Bonaerense)",
+   "jurisdiccion": "Buenos Aires",
+   "licitacion": "Licitación Pública N° 03/2026 (SDO N° 3/2026)"
   },
   {
    "id": "lhq84xv-1gr7dcl",
-   "actualizado": "2026-10-22T21:03:49.999Z",
+   "jurisdiccion": "Buenos Aires",
    "objeto": "Recuperación Urbana Arroyo Güemes, Gral. San Martín",
+   "actualizado": "2026-10-22T21:03:49.999Z",
+   "licitacion": "LPN N° 02/26 (BIRF 8736-AR)",
    "registros": [
     {
      "empresa": "Construmex S.A.",
@@ -2212,15 +2214,10 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "licitacion": "LPN N° 02/26 (BIRF 8736-AR)",
-   "jurisdiccion": "Buenos Aires"
+   ]
   },
   {
    "id": "lhvvgmu-k19buy",
-   "objeto": "Reparación de 7,5 km del paso urbano de la Ruta Nacional N° 33, tramo El Cholo",
-   "actualizado": "2026-10-22T21:03:24.658Z",
-   "licitacion": "s/nro",
    "registros": [
     {
      "empresa": "Avinco Construcciones S.A.",
@@ -2258,12 +2255,14 @@
      "via": "novedad"
     }
    ],
-   "jurisdiccion": "Buenos Aires"
+   "jurisdiccion": "Buenos Aires",
+   "actualizado": "2026-10-22T21:03:24.658Z",
+   "licitacion": "s/nro",
+   "objeto": "Reparación de 7,5 km del paso urbano de la Ruta Nacional N° 33, tramo El Cholo"
   },
   {
    "id": "li8q7x8-2fzznv",
    "licitacion": "AR-MEYSP-509667-CS-QCBS-2",
-   "actualizado": "2026-10-20T15:58:41.198Z",
    "jurisdiccion": "Salta",
    "objeto": "Consultoría: Proyecto Ejecutivo y Evaluación de Impacto Ambiental y Social de la planta de tratamiento de aguas residuales (líquidos cloacales) de San Antonio de los Cobres",
    "registros": [
@@ -2274,14 +2273,13 @@
      "tipo": "abierto",
      "via": "outlook"
     }
-   ]
+   ],
+   "actualizado": "2026-10-20T15:58:41.198Z"
   },
   {
    "id": "liodr5s-1l44s1f",
-   "objeto": "Construcción Gasoducto Ruta 20 - Gasoductos para el Desarrollo, Etapa N° 2: ejecución y puesta en marcha 'listo para funcionar' del Gasoducto Troncal Ruta 20 (abastece Bouquet, María Susana, Piamonte,",
-   "jurisdiccion": "Santa Fe",
    "actualizado": "2026-11-03T12:29:06.025Z",
-   "licitacion": "Licitación Pública N° 05/26",
+   "jurisdiccion": "Santa Fe",
    "registros": [
     {
      "empresa": "SAIKO S.A. - PROEMO INGENIERÍA S.R.L. UT",
@@ -2290,14 +2288,12 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública N° 05/26",
+   "objeto": "Construcción Gasoducto Ruta 20 - Gasoductos para el Desarrollo, Etapa N° 2: ejecución y puesta en marcha 'listo para funcionar' del Gasoducto Troncal Ruta 20 (abastece Bouquet, María Susana, Piamonte,"
   },
   {
    "id": "litsut2-ynph6s",
-   "licitacion": "Licitación Pública N° 03/2026",
-   "jurisdiccion": "Córdoba",
-   "actualizado": "2026-11-03T20:14:45.965Z",
-   "objeto": "Construcción del sistema de desagües pluviales: más de 1.000 metros de conductos subterráneos, canal a cielo abierto y cruce de la Ruta Nacional 158",
    "registros": [
     {
      "empresa": "AFEMA S.A.",
@@ -2320,13 +2316,15 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública N° 03/2026",
+   "actualizado": "2026-11-03T20:14:45.965Z",
+   "objeto": "Construcción del sistema de desagües pluviales: más de 1.000 metros de conductos subterráneos, canal a cielo abierto y cruce de la Ruta Nacional 158",
+   "jurisdiccion": "Córdoba"
   },
   {
    "id": "liy2tzc-wvbqrd",
    "licitacion": "Licitación Privada N° 03/2026",
-   "actualizado": "2026-10-26T17:45:33.295Z",
-   "objeto": "Construcción de obras de arte y obras complementarias Ruta Provincial N° 46 - Circunvalación ciudad de Andalgalá e ingreso sur, Sección I",
    "jurisdiccion": "Catamarca",
    "registros": [
     {
@@ -2336,12 +2334,15 @@
      "fecha": "2026-10-26",
      "empresa": "GUIDO MOGETTA S.A."
     }
-   ]
+   ],
+   "objeto": "Construcción de obras de arte y obras complementarias Ruta Provincial N° 46 - Circunvalación ciudad de Andalgalá e ingreso sur, Sección I",
+   "actualizado": "2026-10-26T17:45:33.295Z"
   },
   {
    "id": "lj3km1e-1t4vs6y",
+   "actualizado": "2026-10-22T21:02:54.887Z",
    "objeto": "Construcción de 10 viviendas (dúplex), infraestructura y plan de reasentamiento en los barrios Pacífica, Morro y Juvenil",
-   "jurisdiccion": "Neuquén",
+   "licitacion": "Licitación Pública Nacional N° 01/2026 (segundo llamado)",
    "registros": [
     {
      "empresa": "Estructuras Oeste S.A.",
@@ -2351,8 +2352,7 @@
      "via": "novedad"
     }
    ],
-   "licitacion": "Licitación Pública Nacional N° 01/2026 (segundo llamado)",
-   "actualizado": "2026-10-22T21:02:54.887Z"
+   "jurisdiccion": "Neuquén"
   },
   {
    "id": "ljne518-1doqmbi",
@@ -2379,7 +2379,8 @@
   },
   {
    "id": "lkios0n-drbj61",
-   "jurisdiccion": "Córdoba",
+   "licitacion": "s/nro",
+   "actualizado": "2026-10-22T21:02:01.376Z",
    "objeto": "Construcción de doble calzada en avenida Reforma Universitaria, con mejora de rotondas e iluminación LED",
    "registros": [
     {
@@ -2390,8 +2391,7 @@
      "via": "novedad"
     }
    ],
-   "licitacion": "s/nro",
-   "actualizado": "2026-10-22T21:02:01.376Z"
+   "jurisdiccion": "Córdoba"
   },
   {
    "id": "ll74mc8-wjfrz0",
@@ -2425,8 +2425,7 @@
   },
   {
    "id": "ll7bi9u-1huevoa",
-   "jurisdiccion": "Neuquén",
-   "licitacion": "Licitación Pública N° 003/2026",
+   "objeto": "Pavimentación de las calles Batilana y Otazúa (sector El Chacay): 601 metros lineales / 8.000 m2, con ciclovía, dársenas de estacionamiento, desagües pluviales y cloacas previas",
    "registros": [
     {
      "empresa": "Desarrollos Inmobiliarios Australes",
@@ -2436,11 +2435,16 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Pavimentación de las calles Batilana y Otazúa (sector El Chacay): 601 metros lineales / 8.000 m2, con ciclovía, dársenas de estacionamiento, desagües pluviales y cloacas previas",
-   "actualizado": "2026-10-22T21:03:42.886Z"
+   "jurisdiccion": "Neuquén",
+   "actualizado": "2026-10-22T21:03:42.886Z",
+   "licitacion": "Licitación Pública N° 003/2026"
   },
   {
    "id": "llzq680-1ov5tq4",
+   "jurisdiccion": "Buenos Aires",
+   "objeto": "Expansión del Servicio de Agua Potable - Redes de Agua Zona Oeste - Localidad de Mercedes - Partido de Mercedes",
+   "actualizado": "2026-10-28T23:22:28.353Z",
+   "licitacion": "Licitación Pública Nacional N° 1/25 (CAF)",
    "registros": [
     {
      "empresa": "BAUBER S.A.",
@@ -2449,15 +2453,10 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ],
-   "objeto": "Expansión del Servicio de Agua Potable - Redes de Agua Zona Oeste - Localidad de Mercedes - Partido de Mercedes",
-   "jurisdiccion": "Buenos Aires",
-   "actualizado": "2026-10-28T23:22:28.353Z",
-   "licitacion": "Licitación Pública Nacional N° 1/25 (CAF)"
+   ]
   },
   {
    "id": "lmcsfo-15phx5e",
-   "jurisdiccion": "Río Negro",
    "registros": [
     {
      "empresa": "Ribeiro S.R.L.",
@@ -2468,14 +2467,12 @@
     }
    ],
    "actualizado": "2026-11-19T20:24:00.572Z",
+   "jurisdiccion": "Río Negro",
    "objeto": "Obra: mejorativas por emergencias (Ley 5882) en Ruta Nacional 22, tramo Cipolletti, sección km 1202 a km 1215 (Tramo III) - colectoras Puente 83",
    "licitacion": "Contratación Directa por urgencia N° 50/2026"
   },
   {
    "id": "lmxth55-u9aay9",
-   "licitacion": "Licitación Pública N° 19/2026",
-   "actualizado": "2026-11-16T18:49:31.416Z",
-   "objeto": "Mejoramiento de aprox. 28 km de la Ruta Nacional 40 Norte, tramo Tucunuco - San Roque (Jáchal, San Juan): ensanche, pavimentación, banquinas y drenaje",
    "jurisdiccion": "San Juan",
    "registros": [
     {
@@ -2506,13 +2503,17 @@
      "tipo": "abierto",
      "via": "outlook"
     }
-   ]
+   ],
+   "actualizado": "2026-11-16T18:49:31.416Z",
+   "objeto": "Mejoramiento de aprox. 28 km de la Ruta Nacional 40 Norte, tramo Tucunuco - San Roque (Jáchal, San Juan): ensanche, pavimentación, banquinas y drenaje",
+   "licitacion": "Licitación Pública N° 19/2026"
   },
   {
    "id": "ln1db0d-1mnalfv",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 5: Hospital de Odontología Dr. Ramón Carrillo, Hospital de Quemados Dr. Arturo U. Illia, Hospital",
+   "jurisdiccion": "CABA",
    "licitacion": "Licitación Pública de Obra Pública N° 401-0056-LPU26 (Grupo N° 5)",
    "actualizado": "2026-10-22T21:02:19.251Z",
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 5: Hospital de Odontología Dr. Ramón Carrillo, Hospital de Quemados Dr. Arturo U. Illia, Hospital",
    "registros": [
     {
      "empresa": "SES Sociedad Anónima",
@@ -2535,15 +2536,10 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "jurisdiccion": "CABA"
+   ]
   },
   {
    "id": "ln7lyqm-1yapejo",
-   "jurisdiccion": "Neuquén",
-   "actualizado": "2026-10-26T17:45:28.339Z",
-   "objeto": "Construcción de un nuevo Centro Deportivo Comunitario en San Patricio del Chañar",
-   "licitacion": "Licitación Pública N° 08/26",
    "registros": [
     {
      "empresa": "Blackhall Construcciones SRL",
@@ -2552,12 +2548,17 @@
      "fecha": "2026-10-26",
      "via": "outlook"
     }
-   ]
+   ],
+   "jurisdiccion": "Neuquén",
+   "licitacion": "Licitación Pública N° 08/26",
+   "actualizado": "2026-10-26T17:45:28.339Z",
+   "objeto": "Construcción de un nuevo Centro Deportivo Comunitario en San Patricio del Chañar"
   },
   {
    "id": "lnaq4at-qak2s7",
-   "actualizado": "2026-10-22T21:04:07.978Z",
+   "licitacion": "s/nro",
    "jurisdiccion": "Mendoza",
+   "objeto": "Estación Transformadora Mendoza Norte 220/132 kV y obras complementarias (~11,7 km de línea aérea doble terna 132 kV y ~850 m de cable subterráneo hasta ET Las Heras)",
    "registros": [
     {
      "empresa": "Distrocuyo S.A.",
@@ -2581,12 +2582,13 @@
      "via": "novedad"
     }
    ],
-   "licitacion": "s/nro",
-   "objeto": "Estación Transformadora Mendoza Norte 220/132 kV y obras complementarias (~11,7 km de línea aérea doble terna 132 kV y ~850 m de cable subterráneo hasta ET Las Heras)"
+   "actualizado": "2026-10-22T21:04:07.978Z"
   },
   {
    "id": "loiwqb4-15sgha9",
+   "objeto": "Remodelación integral edificio ACC, edificio de potencia, edificio simulador, edificio operativo, TWR y nueva caseta PSA - Comodoro Rivadavia",
    "jurisdiccion": "Nación",
+   "licitacion": "Licitación Pública 07/2026",
    "registros": [
     {
      "empresa": "INGENIERÍA Y ARQUITECTURA S.A.",
@@ -2603,16 +2605,11 @@
      "via": "novedad"
     }
    ],
-   "objeto": "Remodelación integral edificio ACC, edificio de potencia, edificio simulador, edificio operativo, TWR y nueva caseta PSA - Comodoro Rivadavia",
-   "licitacion": "Licitación Pública 07/2026",
    "actualizado": "2026-10-29T13:07:07.605Z"
   },
   {
    "id": "lonlmes-iw68v4",
-   "jurisdiccion": "Salta",
    "objeto": "Provisión y reemplazo de poste de alumbrado en el depósito de automotores",
-   "licitacion": "Contratación Abreviada - Expte. Adm. N° 54729/2026",
-   "actualizado": "2026-10-26T17:45:31.975Z",
    "registros": [
     {
      "email": "ingenieria@h8srl.com",
@@ -2621,7 +2618,10 @@
      "via": "outlook",
      "fecha": "2026-10-26"
     }
-   ]
+   ],
+   "actualizado": "2026-10-26T17:45:31.975Z",
+   "licitacion": "Contratación Abreviada - Expte. Adm. N° 54729/2026",
+   "jurisdiccion": "Salta"
   },
   {
    "id": "lox7lid-1nhv61x",
@@ -2634,16 +2634,13 @@
      "fecha": "2026-10-26"
     }
    ],
-   "licitacion": "Exp. 28558/2026",
-   "actualizado": "2026-10-26T17:45:32.864Z",
    "objeto": "Nueva fuente de abastecimiento de agua potable e impulsión en Av. Tavella, Zona Este, Salta Capital",
-   "jurisdiccion": "Salta"
+   "actualizado": "2026-10-26T17:45:32.864Z",
+   "jurisdiccion": "Salta",
+   "licitacion": "Exp. 28558/2026"
   },
   {
    "id": "lpdq898-fm8ij0",
-   "objeto": "Obra \"45 Departamentos e Infraestructura Complejo El Carmen\" (demanda libre)",
-   "jurisdiccion": "Jujuy",
-   "licitacion": "Licitación Pública N° 2/2026 (IVUJ)",
    "registros": [
     {
      "empresa": "Villanueva e Hijos S.A.",
@@ -2660,10 +2657,16 @@
      "via": "novedad"
     }
    ],
-   "actualizado": "2026-10-22T21:04:22.029Z"
+   "actualizado": "2026-10-22T21:04:22.029Z",
+   "licitacion": "Licitación Pública N° 2/2026 (IVUJ)",
+   "jurisdiccion": "Jujuy",
+   "objeto": "Obra \"45 Departamentos e Infraestructura Complejo El Carmen\" (demanda libre)"
   },
   {
    "id": "lqgrwd0-1d0rher",
+   "licitacion": "Licitación Pública con Soporte Digital - Solicitud de Cotización 2026/000050 (Expte. 0733-012280/2026)",
+   "objeto": "Obras de readecuación y mantenimiento de canales de la Provincia de Córdoba - Zona III - Año 2027",
+   "actualizado": "2026-11-18T20:21:28.488Z",
    "registros": [
     {
      "empresa": "VADIEG S.A.",
@@ -2673,15 +2676,10 @@
      "via": "outlook"
     }
    ],
-   "actualizado": "2026-11-18T20:21:28.488Z",
-   "objeto": "Obras de readecuación y mantenimiento de canales de la Provincia de Córdoba - Zona III - Año 2027",
-   "jurisdiccion": "Córdoba",
-   "licitacion": "Licitación Pública con Soporte Digital - Solicitud de Cotización 2026/000050 (Expte. 0733-012280/2026)"
+   "jurisdiccion": "Córdoba"
   },
   {
    "id": "lqx2ee4-dndly0",
-   "objeto": "Desvío de tránsito pesado RP 91, segunda etapa - Renglón 2: circunvalación de Serodino con dos rotondas (losas de hormigón, iluminación LED, señalización)",
-   "actualizado": "2026-11-24T13:11:06.539Z",
    "registros": [
     {
      "fecha": "2026-11-13",
@@ -2713,13 +2711,14 @@
     }
    ],
    "licitacion": "Licitación Pública Nacional e Internacional N° 01/26 - Renglón 2",
-   "jurisdiccion": "Santa Fe"
+   "actualizado": "2026-11-24T13:11:06.539Z",
+   "jurisdiccion": "Santa Fe",
+   "objeto": "Desvío de tránsito pesado RP 91, segunda etapa - Renglón 2: circunvalación de Serodino con dos rotondas (losas de hormigón, iluminación LED, señalización)"
   },
   {
    "id": "lqyi45c-nekqoy",
-   "objeto": "Repavimentación integral de 5,6 km de calzada de la Ruta Provincial N° 80 (ingreso al Aeropuerto de Bariloche), con mejoras complementarias del corredor vial. Inicio de obra",
-   "licitacion": "Licitación Pública N° 4/2026",
    "actualizado": "2026-10-26T17:45:35.030Z",
+   "jurisdiccion": "Río Negro",
    "registros": [
     {
      "email": "administracion@agrovialsur.com",
@@ -2729,12 +2728,15 @@
      "via": "outlook"
     }
    ],
-   "jurisdiccion": "Río Negro"
+   "objeto": "Repavimentación integral de 5,6 km de calzada de la Ruta Provincial N° 80 (ingreso al Aeropuerto de Bariloche), con mejoras complementarias del corredor vial. Inicio de obra",
+   "licitacion": "Licitación Pública N° 4/2026"
   },
   {
    "id": "lqyzia1-1yzds4t",
-   "objeto": "Colector Infanta Isabel - Colectora Máxima Noreste, Primera Etapa",
    "jurisdiccion": "Mendoza",
+   "actualizado": "2026-11-05T15:22:05.207Z",
+   "objeto": "Colector Infanta Isabel - Colectora Máxima Noreste, Primera Etapa",
+   "licitacion": "Licitación Pública N° 02/26 (Expte. 2213-26)",
    "registros": [
     {
      "empresa": "Constructora San Guillermo S.A. - Constructora San José S.R.L. - Colector UT",
@@ -2743,9 +2745,7 @@
      "tipo": "enviado",
      "via": "outlook"
     }
-   ],
-   "actualizado": "2026-11-05T15:22:05.207Z",
-   "licitacion": "Licitación Pública N° 02/26 (Expte. 2213-26)"
+   ]
   },
   {
    "id": "lrsmikt-2monll",
@@ -2773,16 +2773,16 @@
     }
    ],
    "objeto": "Rehabilitación de pista, rodaje y plataforma del Aeropuerto Internacional \"Gobernador Ramón Trejo Noel\"",
-   "jurisdiccion": "Nación",
+   "licitacion": "s/nro",
    "actualizado": "2026-11-03T20:16:55.214Z",
-   "licitacion": "s/nro"
+   "jurisdiccion": "Nación"
   },
   {
    "id": "ls5w8ph-c05z1n",
-   "objeto": "Construcción Estación Transformadora Mendoza Norte 220/132 kV y obras complementarias",
-   "licitacion": "s/nro",
-   "jurisdiccion": "Mendoza",
    "actualizado": "2026-10-22T21:04:06.247Z",
+   "objeto": "Construcción Estación Transformadora Mendoza Norte 220/132 kV y obras complementarias",
+   "jurisdiccion": "Mendoza",
+   "licitacion": "s/nro",
    "registros": [
     {
      "empresa": "José Cartellone Construcciones Civiles S.A. - Lesko S.A.C.I.F.I.A. UT",
@@ -2816,6 +2816,9 @@
   },
   {
    "id": "lsiixp1-ntvk51",
+   "licitacion": "Licitación Pública de Obra Pública N° 401-0065-LPU26 (Extrahospitalarios Grupo N° 1) - EX-2026-38063331-GCABA-DGACSA",
+   "actualizado": "2026-10-22T21:02:03.003Z",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico de 16 establecimientos extrahospitalarios (casas de medio camino, Centros de Salud y Acción Comunitaria y CESAM)",
    "registros": [
     {
      "empresa": "La Mantovana de Servicios Generales S.A.",
@@ -2825,16 +2828,10 @@
      "via": "novedad"
     }
    ],
-   "jurisdiccion": "CABA",
-   "actualizado": "2026-10-22T21:02:03.003Z",
-   "licitacion": "Licitación Pública de Obra Pública N° 401-0065-LPU26 (Extrahospitalarios Grupo N° 1) - EX-2026-38063331-GCABA-DGACSA",
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico de 16 establecimientos extrahospitalarios (casas de medio camino, Centros de Salud y Acción Comunitaria y CESAM)"
+   "jurisdiccion": "CABA"
   },
   {
    "id": "ltmzjfm-iyvmgk",
-   "objeto": "Provisión e instalación de ascensores en las estaciones Scalabrini Ortiz y Agüero, Línea D de la Red de Subterráneos de Buenos Aires (2 ascensores por estación)",
-   "jurisdiccion": "CABA",
-   "licitacion": "Licitación Pública Nacional N° 265/2026 (EX-2026-25121810-GCABA-SBASE; RESDI-2026-215-GCABA-SBASE)",
    "registros": [
     {
      "empresa": "Ascensores Servas S.A.",
@@ -2844,12 +2841,14 @@
      "via": "outlook"
     }
    ],
-   "actualizado": "2026-11-16T18:59:08.055Z"
+   "actualizado": "2026-11-16T18:59:08.055Z",
+   "jurisdiccion": "CABA",
+   "licitacion": "Licitación Pública Nacional N° 265/2026 (EX-2026-25121810-GCABA-SBASE; RESDI-2026-215-GCABA-SBASE)",
+   "objeto": "Provisión e instalación de ascensores en las estaciones Scalabrini Ortiz y Agüero, Línea D de la Red de Subterráneos de Buenos Aires (2 ascensores por estación)"
   },
   {
    "id": "ltop60r-zhg247",
-   "actualizado": "2026-10-26T17:45:29.151Z",
-   "objeto": "Línea D - Prolongación de la Cochera Taller Congreso de Tucumán: obras civiles pendientes, mejoras en el taller actual, obras eléctricas y trabajos en vías y pasarelas",
+   "jurisdiccion": "CABA",
    "registros": [
     {
      "empresa": "OSP S.A. - MIAVASA S.A. UT (UTE OSP - Miavasa)",
@@ -2859,11 +2858,13 @@
      "fecha": "2026-10-26"
     }
    ],
-   "jurisdiccion": "CABA",
-   "licitacion": "Licitación Pública Internacional N° 255/2025"
+   "licitacion": "Licitación Pública Internacional N° 255/2025",
+   "actualizado": "2026-10-26T17:45:29.151Z",
+   "objeto": "Línea D - Prolongación de la Cochera Taller Congreso de Tucumán: obras civiles pendientes, mejoras en el taller actual, obras eléctricas y trabajos en vías y pasarelas"
   },
   {
    "id": "lttndhu-da0cxk",
+   "jurisdiccion": "Río Negro",
    "actualizado": "2026-10-26T17:45:36.813Z",
    "objeto": "Mejoramiento de desagües pluviales de Cipolletti en tres cuencas: Vélez Sarsfield, Naciones Unidas y Paso de los Libres, para reducir inundaciones",
    "registros": [
@@ -2875,11 +2876,11 @@
      "email": "ribeiro@ribeirosrl.com.ar"
     }
    ],
-   "licitacion": "Licitación Pública N° 10/2026 (DPA)",
-   "jurisdiccion": "Río Negro"
+   "licitacion": "Licitación Pública N° 10/2026 (DPA)"
   },
   {
    "id": "lu2vj5u-18xm4sm",
+   "licitacion": "Licitación Pública N° 1/2026 (IVUJ)",
    "registros": [
     {
      "empresa": "Villanueva e Hijos S.A.",
@@ -2896,16 +2897,12 @@
      "via": "novedad"
     }
    ],
-   "actualizado": "2026-10-22T21:04:15.483Z",
    "jurisdiccion": "Jujuy",
-   "licitacion": "Licitación Pública N° 1/2026 (IVUJ)",
-   "objeto": "Ejecución de 20 departamentos para la Asociación del Personal Legislativo (APL) Jujuy, barrio Alto Comedero"
+   "objeto": "Ejecución de 20 departamentos para la Asociación del Personal Legislativo (APL) Jujuy, barrio Alto Comedero",
+   "actualizado": "2026-10-22T21:04:15.483Z"
   },
   {
    "id": "lum5qhj-y6tfuz",
-   "licitacion": "Licitación Privada N° 09/2026 (Min. Educación)",
-   "jurisdiccion": "Río Negro",
-   "actualizado": "2026-10-22T21:03:17.256Z",
    "objeto": "Reparación de techos, construcción de escalera de emergencia y mejoras de seguridad en la Escuela Primaria N° 16 (edificio histórico)",
    "registros": [
     {
@@ -2915,14 +2912,17 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ]
+   ],
+   "actualizado": "2026-10-22T21:03:17.256Z",
+   "licitacion": "Licitación Privada N° 09/2026 (Min. Educación)",
+   "jurisdiccion": "Río Negro"
   },
   {
    "id": "lw5ofba-66wy48",
-   "objeto": "Contratación de servicios integrales de recolección de residuos, higiene urbana y prestaciones conexas por 96 meses",
    "licitacion": "Licitación Pública N° 1061",
-   "jurisdiccion": "Mendoza",
+   "objeto": "Contratación de servicios integrales de recolección de residuos, higiene urbana y prestaciones conexas por 96 meses",
    "actualizado": "2026-11-16T18:48:22.736Z",
+   "jurisdiccion": "Mendoza",
    "registros": [
     {
      "empresa": "Vitsa",
@@ -2936,7 +2936,7 @@
   {
    "id": "lw7b77m-189a3ug",
    "objeto": "Remodelación integral de centro obstétrico, internaciones y áreas complementarias en los pabellones IV y II del Hospital General de Agudos Parmenio T. Piñero",
-   "licitacion": "Licitación Obra Pública N° 47/DGACSA/26 (LP 401-0047-LPU26)",
+   "actualizado": "2026-11-16T18:58:35.480Z",
    "registros": [
     {
      "empresa": "LO BRUNO ESTRUCTURAS S.A.",
@@ -2947,10 +2947,11 @@
     }
    ],
    "jurisdiccion": "CABA",
-   "actualizado": "2026-11-16T18:58:35.480Z"
+   "licitacion": "Licitación Obra Pública N° 47/DGACSA/26 (LP 401-0047-LPU26)"
   },
   {
    "id": "lw8v9g-1lszukq",
+   "objeto": "Ampliación de la red de gas natural del barrio La Defensa: 1.440 metros de cañería para 94 familias",
    "jurisdiccion": "Río Negro",
    "registros": [
     {
@@ -2969,15 +2970,11 @@
     }
    ],
    "actualizado": "2026-11-17T14:28:11.129Z",
-   "objeto": "Ampliación de la red de gas natural del barrio La Defensa: 1.440 metros de cañería para 94 familias",
    "licitacion": "Concurso de Precios N° 07/2026"
   },
   {
    "id": "lwj29ii-uxh6y0",
-   "objeto": "Desagües pluviales Barrio Los Cachorros y Derqui",
-   "jurisdiccion": "Buenos Aires",
    "actualizado": "2026-11-18T17:49:23.277Z",
-   "licitacion": "LPI N° 5/26 (CAF)",
    "registros": [
     {
      "empresa": "CONSTRUMEX S.A.",
@@ -2986,10 +2983,16 @@
      "tipo": "abierto",
      "via": "outlook"
     }
-   ]
+   ],
+   "licitacion": "LPI N° 5/26 (CAF)",
+   "objeto": "Desagües pluviales Barrio Los Cachorros y Derqui",
+   "jurisdiccion": "Buenos Aires"
   },
   {
    "id": "lwvho04-qsxrws",
+   "jurisdiccion": "Neuquén",
+   "actualizado": "2026-10-28T19:23:49.052Z",
+   "licitacion": "s/nro",
    "registros": [
     {
      "empresa": "Piuterra S.A.",
@@ -3006,14 +3009,10 @@
      "via": "outlook"
     }
    ],
-   "actualizado": "2026-10-28T19:23:49.052Z",
-   "licitacion": "s/nro",
-   "jurisdiccion": "Neuquén",
    "objeto": "Elaboración y colocación de 400 toneladas de concreto asfáltico en caliente para el sur del barrio Otaño y otros sectores (Av. Misiones y calles transversales)"
   },
   {
    "id": "lxbmggw-7y4uu",
-   "actualizado": "2026-10-30T17:12:54.134Z",
    "registros": [
     {
      "fecha": "2026-10-13",
@@ -3044,14 +3043,16 @@
      "via": "novedad"
     }
    ],
-   "jurisdiccion": "Río Negro",
    "licitacion": "Licitación Pública N° 07-2026",
-   "objeto": "Ordenamiento vial, conectividad, ampliación de capacidad y seguridad en Av. Presidente Juan Domingo Perón, Cipolletti"
+   "objeto": "Ordenamiento vial, conectividad, ampliación de capacidad y seguridad en Av. Presidente Juan Domingo Perón, Cipolletti",
+   "jurisdiccion": "Río Negro",
+   "actualizado": "2026-10-30T17:12:54.134Z"
   },
   {
    "id": "lxlcl3g-ql7xvd",
-   "actualizado": "2026-10-22T21:02:47.715Z",
    "objeto": "Segunda etapa de refuerzos en losas - Escuela Industrial Superior (EIS)",
+   "jurisdiccion": "Nación",
+   "actualizado": "2026-10-22T21:02:47.715Z",
    "licitacion": "Contratación Directa 04/26 DOSC-DCU",
    "registros": [
     {
@@ -3075,15 +3076,11 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ],
-   "jurisdiccion": "Nación"
+   ]
   },
   {
    "id": "lxr96h8-13ktlcm",
    "jurisdiccion": "CABA",
-   "actualizado": "2026-10-22T21:04:00.222Z",
-   "objeto": "Obra de ampliación del Polideportivo Polo Educativo Mataderos (D.E. N° 20), Murguiondo 2151",
-   "licitacion": "Licitación Pública N° 558-0045-LPU26",
    "registros": [
     {
      "empresa": "GUIGIVAN S.R.L.",
@@ -3134,14 +3131,14 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ]
+   ],
+   "licitacion": "Licitación Pública N° 558-0045-LPU26",
+   "actualizado": "2026-10-22T21:04:00.222Z",
+   "objeto": "Obra de ampliación del Polideportivo Polo Educativo Mataderos (D.E. N° 20), Murguiondo 2151"
   },
   {
    "id": "lxxyuip-mezxf9",
-   "jurisdiccion": "La Pampa",
    "actualizado": "2026-10-22T21:03:34.410Z",
-   "objeto": "Demolición del puente existente y construcción de un nuevo puente carretero sobre el río Salado, más remodelación de accesos y travesía urbana de la Ruta Provincial N° 20",
-   "licitacion": "Resolución N° 631/2026",
    "registros": [
     {
      "empresa": "Ribeiro S.R.L.",
@@ -3150,13 +3147,16 @@
      "tipo": "enviado",
      "via": "novedad"
     }
-   ]
+   ],
+   "jurisdiccion": "La Pampa",
+   "licitacion": "Resolución N° 631/2026",
+   "objeto": "Demolición del puente existente y construcción de un nuevo puente carretero sobre el río Salado, más remodelación de accesos y travesía urbana de la Ruta Provincial N° 20"
   },
   {
    "id": "lytxonc-1iiovzc",
-   "jurisdiccion": "Río Negro",
-   "licitacion": "Plan Director de Agua Potable de General Roca (N° no informado)",
    "objeto": "Plan Director de Agua Potable de General Roca: nueva cisterna, ampliación de la planta potabilizadora de Stefenelli (+50% de capacidad de producción) y ampliación de la red con más de 22.000 metros de",
+   "licitacion": "Plan Director de Agua Potable de General Roca (N° no informado)",
+   "actualizado": "2026-10-22T21:03:58.118Z",
    "registros": [
     {
      "empresa": "Roque Mocciola S.A.",
@@ -3180,18 +3180,20 @@
      "via": "novedad"
     }
    ],
-   "actualizado": "2026-10-22T21:03:58.118Z"
+   "jurisdiccion": "Río Negro"
   },
   {
    "id": "lzdpokj-1u32v7z",
+   "licitacion": "Licitación Pública N° 25/2025 (DPA)",
    "registros": [],
    "actualizado": "2026-10-30T17:12:04.895Z",
    "jurisdiccion": "Río Negro",
-   "licitacion": "Licitación Pública N° 25/2025 (DPA)",
    "objeto": "Sistema de Desagües Cloacales de El Bolsón"
   },
   {
    "id": "lzrgilk-gflp11",
+   "licitacion": "Licitación Obra Pública N° 33/DGACSA/26 (LP 401-0033-LPU26)",
+   "jurisdiccion": "CABA",
    "registros": [
     {
      "tipo": "enviado",
@@ -3202,13 +3204,10 @@
     }
    ],
    "actualizado": "2026-10-26T16:01:30.649Z",
-   "objeto": "Remodelación integral de laboratorios y consultorios en diferentes pabellones del Hospital de Infecciosas Francisco J. Muñiz, con provisión de materiales, equipos y mano de obra",
-   "jurisdiccion": "CABA",
-   "licitacion": "Licitación Obra Pública N° 33/DGACSA/26 (LP 401-0033-LPU26)"
+   "objeto": "Remodelación integral de laboratorios y consultorios en diferentes pabellones del Hospital de Infecciosas Francisco J. Muñiz, con provisión de materiales, equipos y mano de obra"
   },
   {
    "id": "lztfqo-109jihq",
-   "jurisdiccion": "Río Negro",
    "registros": [
     {
      "empresa": "Arideros S.R.L.",
@@ -3218,23 +3217,24 @@
      "via": "novedad"
     }
    ],
-   "licitacion": "Licitación Pública N° 5/26 (ARSA)",
+   "jurisdiccion": "Río Negro",
+   "objeto": "Ejecución para refuerzo de red de agua potable zona noreste de Allen",
    "actualizado": "2026-10-22T21:03:45.590Z",
-   "objeto": "Ejecución para refuerzo de red de agua potable zona noreste de Allen"
+   "licitacion": "Licitación Pública N° 5/26 (ARSA)"
   }
  ],
  "novedades_vistas": [
   {
    "id": "l100ewvw-1chc67i",
-   "fecha": "2026-10-22T21:02:06.786Z",
+   "clave": "sobres_abiertos|2026-10-16",
    "objeto": "Construcción Nuevo Hospital de Oliva - Dpto. Tercero Arriba",
-   "clave": "sobres_abiertos|2026-10-16"
+   "fecha": "2026-10-22T21:02:06.786Z"
   },
   {
    "id": "l102tgn0-bunmbv",
-   "clave": "sobres_abiertos|2026-10-06",
+   "objeto": "Obra: Centro de Salud. Nuevo Edificio. Barrio Procrear. Zapala - Programa de Desarrollo Urbano y Mejora del Hábitat en la Provincia del Neuquén (AR-L1420 BID)",
    "fecha": "2026-11-17T14:32:44.472Z",
-   "objeto": "Obra: Centro de Salud. Nuevo Edificio. Barrio Procrear. Zapala - Programa de Desarrollo Urbano y Mejora del Hábitat en la Provincia del Neuquén (AR-L1420 BID)"
+   "clave": "sobres_abiertos|2026-10-06"
   },
   {
    "id": "l10si4qk-10ucbwc",
@@ -3250,21 +3250,21 @@
   },
   {
    "id": "l11hhkwg-18jx93m",
-   "objeto": "Desagüe pluvial Mengelle",
    "fecha": "2026-10-26T15:46:29.143Z",
-   "clave": "sobres_abiertos|2026-10-23"
+   "clave": "sobres_abiertos|2026-10-23",
+   "objeto": "Desagüe pluvial Mengelle"
   },
   {
    "id": "l12gg3zx-1yb8u7h",
-   "fecha": "2026-10-27T19:02:44.708Z",
    "objeto": "Reparación, bacheo y repavimentación de la Ruta Provincial 82 en Bariloche, seis tramos, aprox. 2.761 metros",
+   "fecha": "2026-10-27T19:02:44.708Z",
    "clave": "adjudicada|2026-10-24"
   },
   {
    "id": "l137fwgn-h0wis3",
+   "fecha": "2026-11-06T13:19:16.760Z",
    "clave": "sobres_abiertos|2026-11-03",
-   "objeto": "Sistema de tratamiento de efluentes cloacales, Escuela Primaria N° 27, Allen",
-   "fecha": "2026-11-06T13:19:16.760Z"
+   "objeto": "Sistema de tratamiento de efluentes cloacales, Escuela Primaria N° 27, Allen"
   },
   {
    "id": "l13owu2c-awovk2",
@@ -3280,15 +3280,15 @@
   },
   {
    "id": "l14grobi-e7ucoo",
-   "clave": "sobres_abiertos|2026-11-04",
+   "objeto": "Completamiento de instalación contra incendio - Nave 2 - Facultad de Ciencias Médicas (FCM)",
    "fecha": "2026-11-24T13:44:30.359Z",
-   "objeto": "Completamiento de instalación contra incendio - Nave 2 - Facultad de Ciencias Médicas (FCM)"
+   "clave": "sobres_abiertos|2026-11-04"
   },
   {
    "id": "l1557ihk-wvf1s4",
-   "clave": "sobres_abiertos|2026-03-27",
+   "objeto": "Desvío de tránsito pesado RP 91, segunda etapa - Renglón 1: repavimentación de 11.000 m con losas de hormigón y dos rotondas en el acceso a Timbúes (iluminación",
    "fecha": "2026-11-13T15:55:00.606Z",
-   "objeto": "Desvío de tránsito pesado RP 91, segunda etapa - Renglón 1: repavimentación de 11.000 m con losas de hormigón y dos rotondas en el acceso a Timbúes (iluminación"
+   "clave": "sobres_abiertos|2026-03-27"
   },
   {
    "id": "l15ig5yl-dbtqzz",
@@ -3304,9 +3304,9 @@
   },
   {
    "id": "l165cn3g-zzuzng",
-   "clave": "sobres_abiertos|2026-10-09",
    "objeto": "Pavimentación y ejecución de cordón cuneta en el barrio Las Piedritas (más de 3.700 metros de calles)",
-   "fecha": "2026-11-17T14:32:27.072Z"
+   "fecha": "2026-11-17T14:32:27.072Z",
+   "clave": "sobres_abiertos|2026-10-09"
   },
   {
    "id": "l166ei80-pfbrue",
@@ -3316,80 +3316,80 @@
   },
   {
    "id": "l167x9r3-llcdwp",
-   "fecha": "2026-11-17T14:27:53.920Z",
    "clave": "estado|2026-10-23",
+   "fecha": "2026-11-17T14:27:53.920Z",
    "objeto": "Reordenamiento, saneamiento y retiro de cableado aéreo en desuso en la ciudad de Rosario"
   },
   {
    "id": "l173hujh-ecstdt",
+   "fecha": "2026-11-13T15:53:02.166Z",
    "clave": "sobres_abiertos|2026-10-15",
-   "objeto": "Nueva planta de tratamiento de aguas residuales con destino a Las Heras, Provincia de Santa Cruz",
-   "fecha": "2026-11-13T15:53:02.166Z"
+   "objeto": "Nueva planta de tratamiento de aguas residuales con destino a Las Heras, Provincia de Santa Cruz"
   },
   {
    "id": "l17whge9-9qmg1a",
-   "fecha": "2026-10-26T16:00:53.806Z",
+   "objeto": "Recambio Acueducto del Anillo de Distribución de Mercedes",
    "clave": "adjudicada|2026-10-08",
-   "objeto": "Recambio Acueducto del Anillo de Distribución de Mercedes"
+   "fecha": "2026-10-26T16:00:53.806Z"
   },
   {
    "id": "l19s0tcs-iw4igc",
-   "fecha": "2026-10-30T15:38:57.244Z",
    "objeto": "Construcción de cordón cuneta y veredas (1.288 m) - localidad de Cobres",
-   "clave": "nueva|2026-10-28"
+   "clave": "nueva|2026-10-28",
+   "fecha": "2026-10-30T15:38:57.244Z"
   },
   {
    "id": "l19vltyu-1g8qzqk",
    "objeto": "Obra: Urbanización Integral Barrio Aitue, Chacra 30, San Martín de los Andes - Programa de Desarrollo Urbano y Mejora del Hábitat en la Provincia del Neuquén (A",
-   "fecha": "2026-11-17T14:34:03.384Z",
-   "clave": "sobres_abiertos|2026-08-19"
+   "clave": "sobres_abiertos|2026-08-19",
+   "fecha": "2026-11-17T14:34:03.384Z"
   },
   {
    "id": "l19x015n-vkmozz",
    "fecha": "2026-11-18T14:46:35.266Z",
-   "objeto": "Ampliación de los talleres de la EPET N° 10 de Plaza Huincul: nuevo módulo educativo de 1.235 m² cubiertos con cuatro talleres (dos eléctricos, uno hidráulico, ",
-   "clave": "adjudicada|2026-11-17"
+   "clave": "adjudicada|2026-11-17",
+   "objeto": "Ampliación de los talleres de la EPET N° 10 de Plaza Huincul: nuevo módulo educativo de 1.235 m² cubiertos con cuatro talleres (dos eléctricos, uno hidráulico, "
   },
   {
    "id": "l1aaxdka-2u87kk",
-   "clave": "sobres_abiertos|2026-10-16",
    "objeto": "Ampliación y refacción del edificio de la Escuela Especial N° 5 'Tenink Aiken' en El Calafate - Programa UNIRSE",
+   "clave": "sobres_abiertos|2026-10-16",
    "fecha": "2026-11-16T19:04:03.999Z"
   },
   {
    "id": "l1ahx1w1-eu209",
+   "fecha": "2026-11-24T13:14:59.890Z",
    "clave": "sobres_abiertos|2026-11-18",
-   "objeto": "Construcción Colector Cloacal Colonia Segovia Etapa II - Sistema El Paramillo, Departamento de Guaymallén",
-   "fecha": "2026-11-24T13:14:59.890Z"
+   "objeto": "Construcción Colector Cloacal Colonia Segovia Etapa II - Sistema El Paramillo, Departamento de Guaymallén"
   },
   {
    "id": "l1asnz4t-1oorz0v",
+   "clave": "sobres_abiertos|2026-10-29",
    "fecha": "2026-11-13T16:00:49.054Z",
-   "objeto": "Construcción de un nuevo Centro Deportivo Comunitario (CDC) en Junín de los Andes - 1.500 m2 cubiertos",
-   "clave": "sobres_abiertos|2026-10-29"
+   "objeto": "Construcción de un nuevo Centro Deportivo Comunitario (CDC) en Junín de los Andes - 1.500 m2 cubiertos"
   },
   {
    "id": "l1ay8gb3-98l363",
    "objeto": "Gestión, operación y mantenimiento integral del recurso físico del establecimiento sito en Monasterio N° 480",
-   "clave": "sobres_abiertos|2026-10-21",
-   "fecha": "2026-11-16T18:58:57.336Z"
+   "fecha": "2026-11-16T18:58:57.336Z",
+   "clave": "sobres_abiertos|2026-10-21"
   },
   {
    "id": "l1b9g2vu-maol44",
-   "fecha": "2026-10-22T21:02:33.906Z",
    "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 7 (salud mental): Centro de Salud Mental CESAM 03 Dr. Art",
-   "clave": "sobres_abiertos|2026-10-13"
+   "clave": "sobres_abiertos|2026-10-13",
+   "fecha": "2026-10-22T21:02:33.906Z"
   },
   {
    "id": "l1bx1owm-v80sum",
    "fecha": "2026-10-26T16:01:07.078Z",
-   "objeto": "Refuncionalización y repavimentación de las Rutas Provinciales N° 1 y N° 51 (Viedma). Firma del contrato de obra",
-   "clave": "adjudicada|2026-10-06"
+   "clave": "adjudicada|2026-10-06",
+   "objeto": "Refuncionalización y repavimentación de las Rutas Provinciales N° 1 y N° 51 (Viedma). Firma del contrato de obra"
   },
   {
    "id": "l1d5kymr-56pmvj",
-   "fecha": "2026-10-09T20:07:18.444Z",
    "clave": "nueva|2026-09-30",
+   "fecha": "2026-10-09T20:07:18.444Z",
    "objeto": "Refuncionalización del Dique Las Lomitas, Parte 1, Campo Quijano, Dpto. Rosario de Lerma"
   },
   {
@@ -3412,8 +3412,8 @@
   },
   {
    "id": "l1f3tsid-1qaj49z",
-   "fecha": "2026-11-11T17:58:51.319Z",
    "objeto": "Reconstrucción de la alcantarilla sobre el arroyo Aisol en la Ruta Provincial N° 173, departamento San Rafael",
+   "fecha": "2026-11-11T17:58:51.319Z",
    "clave": "sobres_abiertos|2026-11-03"
   },
   {
@@ -3424,57 +3424,57 @@
   },
   {
    "id": "l1fkb7bp-1bqfm25",
-   "clave": "sobres_abiertos|2026-09-24",
+   "objeto": "Refacción, restauración y puesta en valor de la Escuela N° 15 Normal \"Domingo Faustino Sarmiento\".",
    "fecha": "2026-10-22T21:02:58.321Z",
-   "objeto": "Refacción, restauración y puesta en valor de la Escuela N° 15 Normal \"Domingo Faustino Sarmiento\"."
+   "clave": "sobres_abiertos|2026-09-24"
   },
   {
    "id": "l1floiyo-1qu5qc2",
+   "objeto": "Construcción Gasoducto Ruta 34 - Gasoductos para el Desarrollo, Etapa N° 2 (punto de vinculación en intersección RP 34 y RP 26s)",
    "fecha": "2026-11-16T18:52:16.464Z",
-   "clave": "adjudicada|2026-11-10",
-   "objeto": "Construcción Gasoducto Ruta 34 - Gasoductos para el Desarrollo, Etapa N° 2 (punto de vinculación en intersección RP 34 y RP 26s)"
+   "clave": "adjudicada|2026-11-10"
   },
   {
    "id": "l1ga7sku-u9v9xo",
-   "clave": "sobres_abiertos|2026-10-30",
    "objeto": "Concesión de explotación hidrocarburífera del área El Medanito por 25 años",
-   "fecha": "2026-11-18T20:23:35.937Z"
+   "fecha": "2026-11-18T20:23:35.937Z",
+   "clave": "sobres_abiertos|2026-10-30"
   },
   {
    "id": "l1i6acvj-gsyz5h",
    "fecha": "2026-11-03T20:17:34.981Z",
-   "objeto": "Refacción de núcleos sanitarios de la Escuela Normal Superior \"Sargento Juan Bautista Cabral\" y de la Escuela N° 245 \"Juan XXIII\", y refuncionalización del J.I.",
-   "clave": "sobres_abiertos|2026-08-12"
+   "clave": "sobres_abiertos|2026-08-12",
+   "objeto": "Refacción de núcleos sanitarios de la Escuela Normal Superior \"Sargento Juan Bautista Cabral\" y de la Escuela N° 245 \"Juan XXIII\", y refuncionalización del J.I."
   },
   {
    "id": "l1imdhci-154yqo",
+   "clave": "sobres_abiertos|2026-09-15",
    "fecha": "2026-10-22T21:03:39.833Z",
-   "objeto": "Construcción de la nueva Plaza Las Hortensias (aprox. 4.811 m²: parquización, iluminación, mobiliario urbano, veredas perimetrales y senderos internos, juegos)",
-   "clave": "sobres_abiertos|2026-09-15"
+   "objeto": "Construcción de la nueva Plaza Las Hortensias (aprox. 4.811 m²: parquización, iluminación, mobiliario urbano, veredas perimetrales y senderos internos, juegos)"
   },
   {
    "id": "l1in06id-zinoat",
-   "fecha": "2026-10-13T15:31:59.763Z",
    "clave": "adjudicada|2026-10-06",
+   "fecha": "2026-10-13T15:31:59.763Z",
    "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Chaco-Santa Fe de la Red Federal de Concesiones — Etapa III: construcción, explotación, administració"
   },
   {
    "id": "l1iyuh68-1ffta9a",
-   "fecha": "2026-11-16T19:03:34.343Z",
    "objeto": "Infraestructura de servicios para 25 lotes en Manzanas E1, E2 y E3: redes cloacales, gas, electricidad, iluminación y conformación de calles",
+   "fecha": "2026-11-16T19:03:34.343Z",
    "clave": "sobres_abiertos|2026-10-29"
   },
   {
    "id": "l1j1q63-9buh6z",
-   "fecha": "2026-10-22T21:02:20.354Z",
    "clave": "sobres_abiertos|2026-10-13",
+   "fecha": "2026-10-22T21:02:20.354Z",
    "objeto": "Mantenimiento y reparación de puentes existentes en la red vial pavimentada de la Provincia de Córdoba"
   },
   {
    "id": "l1jyyulf-1xh6g2v",
    "objeto": "Obra: Nueva Terminal de Ómnibus, San Martín de los Andes (6.800 m² en dos plantas y subsuelo, intersección Ruta 48 y RN 40) - Programa de Desarrollo Urbano y Me",
-   "clave": "sobres_abiertos|2026-10-26",
-   "fecha": "2026-10-29T13:02:07.995Z"
+   "fecha": "2026-10-29T13:02:07.995Z",
+   "clave": "sobres_abiertos|2026-10-26"
   },
   {
    "id": "l1kyyimp-1983t7j",
@@ -3485,44 +3485,44 @@
   {
    "id": "l1lybvlw-1xd42rc",
    "fecha": "2026-11-13T15:47:35.846Z",
-   "objeto": "Obra: Nuevo Natatorio Olímpico, Neuquén Capital - Plan 'Neuquén Vive'",
-   "clave": "sobres_abiertos|2026-10-14"
+   "clave": "sobres_abiertos|2026-10-14",
+   "objeto": "Obra: Nuevo Natatorio Olímpico, Neuquén Capital - Plan 'Neuquén Vive'"
   },
   {
    "id": "l1mbvhaa-19ygw0e",
    "clave": "adjudicada|2026-11-18",
-   "objeto": "Construcción del Gasoducto Ruta 93/33 - Programa \"Gasoductos Para el Desarrollo\" Etapa N° 2.",
-   "fecha": "2026-11-25T21:04:07.038Z"
+   "fecha": "2026-11-25T21:04:07.038Z",
+   "objeto": "Construcción del Gasoducto Ruta 93/33 - Programa \"Gasoductos Para el Desarrollo\" Etapa N° 2."
   },
   {
    "id": "l1mixbq3-18fo8vj",
-   "clave": "sobres_abiertos|2026-11-12",
+   "objeto": "Remodelación de consultorios externos y áreas complementarias en los Hospitales José T. Borda y Braulio A. Moyano",
    "fecha": "2026-11-24T13:43:48.040Z",
-   "objeto": "Remodelación de consultorios externos y áreas complementarias en los Hospitales José T. Borda y Braulio A. Moyano"
+   "clave": "sobres_abiertos|2026-11-12"
   },
   {
    "id": "l1nfibny-bm6lse",
-   "clave": "adjudicada|2026-10-06",
    "objeto": "Obras, mantenimiento y actualización de la red de comunicaciones para sistemas de tránsito en la Ciudad Autónoma de Buenos Aires",
-   "fecha": "2026-10-26T16:01:02.658Z"
-  },
-  {
-   "id": "l1nizzes-175xx0i",
-   "fecha": "2026-10-13T15:25:50.443Z",
-   "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Mesopotámico de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración,",
+   "fecha": "2026-10-26T16:01:02.658Z",
    "clave": "adjudicada|2026-10-06"
   },
   {
+   "id": "l1nizzes-175xx0i",
+   "clave": "adjudicada|2026-10-06",
+   "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Mesopotámico de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración,",
+   "fecha": "2026-10-13T15:25:50.443Z"
+  },
+  {
    "id": "l1o8oefg-1fo1cqs",
-   "fecha": "2026-10-30T15:34:41.252Z",
    "objeto": "Contratación de obra para la construcción del cuartel de bomberos del sitio CNA (Ley 26.566)",
-   "clave": "nueva|2026-10-29"
+   "clave": "nueva|2026-10-29",
+   "fecha": "2026-10-30T15:34:41.252Z"
   },
   {
    "id": "l1p0p34g-1j8f7cr",
    "objeto": "Red de agua potable B° Jesucristo, Etapa I - Los Blancos (2.100 ml de cañería, cámaras y válvulas)",
-   "fecha": "2026-10-30T15:38:47.916Z",
-   "clave": "nueva|2026-10-28"
+   "clave": "nueva|2026-10-28",
+   "fecha": "2026-10-30T15:38:47.916Z"
   },
   {
    "id": "l1p1c95s-18e5ngx",
@@ -3532,195 +3532,195 @@
   },
   {
    "id": "l1paee0l-9sul7x",
+   "clave": "sobres_abiertos|2026-11-17",
    "fecha": "2026-11-24T13:20:59.114Z",
-   "objeto": "Ampliación del Colector Pluvioaluvional del Oeste de la ciudad de Neuquén: tramos V, IV y III, obra de control y derivación hacia el Canal Solalique y un tramo ",
-   "clave": "sobres_abiertos|2026-11-17"
+   "objeto": "Ampliación del Colector Pluvioaluvional del Oeste de la ciudad de Neuquén: tramos V, IV y III, obra de control y derivación hacia el Canal Solalique y un tramo "
   },
   {
    "id": "l1pl9mu0-5qem39",
-   "clave": "nueva|2026-10-29",
    "fecha": "2026-10-29T19:48:43.285Z",
+   "clave": "nueva|2026-10-29",
    "objeto": "Renovación de unidades evaporadoras de aire acondicionado, servicio anual de mantenimiento del sistema de climatización y extracción de aire, y provisión e inst"
   },
   {
    "id": "l1ppj7w0-182k3m8",
+   "clave": "nueva|2026-10-29",
    "fecha": "2026-10-30T15:52:46.828Z",
-   "objeto": "Reparación y refacción de las instalaciones de Manejo del Fuego en Don Bosco N° 648",
-   "clave": "nueva|2026-10-29"
+   "objeto": "Reparación y refacción de las instalaciones de Manejo del Fuego en Don Bosco N° 648"
   },
   {
    "id": "l1qcumif-988hmx",
-   "fecha": "2026-10-22T21:02:39.332Z",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 4: Hospital General de Agudos Dra. Cecilia Grierson, Hosp",
    "clave": "sobres_abiertos|2026-10-07",
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 4: Hospital General de Agudos Dra. Cecilia Grierson, Hosp"
+   "fecha": "2026-10-22T21:02:39.332Z"
   },
   {
    "id": "l1r4tg9f-d3falv",
-   "fecha": "2026-10-28T20:42:56.365Z",
    "clave": "adjudicada|2026-10-15",
-   "objeto": "Desagües pluviales en la Cuenca del Arroyo Duppy Etapa III - Partido de La Matanza"
+   "objeto": "Desagües pluviales en la Cuenca del Arroyo Duppy Etapa III - Partido de La Matanza",
+   "fecha": "2026-10-28T20:42:56.365Z"
   },
   {
    "id": "l1sp1968-s55y7v",
-   "fecha": "2026-10-30T15:39:01.396Z",
    "objeto": "Construcción de tinglado parabólico - Escuela N° 4.708, paraje San Marcos",
-   "clave": "nueva|2026-10-28"
+   "clave": "nueva|2026-10-28",
+   "fecha": "2026-10-30T15:39:01.396Z"
   },
   {
    "id": "l1tqd7mp-uult75",
    "clave": "sobres_abiertos|2026-09-28",
-   "objeto": "Provisión de servicios básicos (energía eléctrica, agua potable y alumbrado público) para 66 lotes del programa Río Negro Suelo Urbano",
-   "fecha": "2026-11-18T14:47:32.633Z"
+   "fecha": "2026-11-18T14:47:32.633Z",
+   "objeto": "Provisión de servicios básicos (energía eléctrica, agua potable y alumbrado público) para 66 lotes del programa Río Negro Suelo Urbano"
   },
   {
    "id": "l1u5l3bc-dfbtla",
-   "objeto": "Reparación, mantenimiento y obras de mejoramiento de los acueductos de los arroyos Los Berros y La Ventana (agua para MCC Minera Sierra Grande, Sierra Grande y ",
    "fecha": "2026-11-26T17:43:12.197Z",
-   "clave": "preadjudicada|2026-11-17"
+   "clave": "preadjudicada|2026-11-17",
+   "objeto": "Reparación, mantenimiento y obras de mejoramiento de los acueductos de los arroyos Los Berros y La Ventana (agua para MCC Minera Sierra Grande, Sierra Grande y "
   },
   {
    "id": "l1ucj02n-xreatm",
-   "objeto": "Iluminación sobre RN N° 34 y acceso a la localidad de Lumbreras (1.500 m de línea aérea, 43 columnas LED)",
    "fecha": "2026-10-30T15:38:55.676Z",
-   "clave": "nueva|2026-10-28"
+   "clave": "nueva|2026-10-28",
+   "objeto": "Iluminación sobre RN N° 34 y acceso a la localidad de Lumbreras (1.500 m de línea aérea, 43 columnas LED)"
   },
   {
    "id": "l1uct6y-1mcz2as",
-   "clave": "sobres_abiertos|2026-10-08",
    "objeto": "Puente sobre Río Panaholma en la localidad de San Lorenzo - Dpto. San Alberto",
+   "clave": "sobres_abiertos|2026-10-08",
    "fecha": "2026-10-22T21:02:36.622Z"
   },
   {
    "id": "l1uei566-1h5kp36",
+   "clave": "sobres_abiertos|2026-11-02",
    "fecha": "2026-11-16T18:58:15.023Z",
-   "objeto": "Remodelación integral de consultorios externos en el Pabellón Peralta Ramos y conector entre los Pabellones Cobo y Olivera, Hospital General de Agudos Bernardin",
-   "clave": "sobres_abiertos|2026-11-02"
+   "objeto": "Remodelación integral de consultorios externos en el Pabellón Peralta Ramos y conector entre los Pabellones Cobo y Olivera, Hospital General de Agudos Bernardin"
   },
   {
    "id": "l1umr1l9-1367wu3",
-   "clave": "sobres_abiertos|2026-10-30",
    "objeto": "Demolición de la Galería de Granos del Puerto de Mar del Plata",
+   "clave": "sobres_abiertos|2026-10-30",
    "fecha": "2026-11-16T18:57:12.752Z"
   },
   {
    "id": "l1vj9fdo-1hp9k8l",
-   "clave": "preadjudicada|2026-10-26",
    "fecha": "2026-10-29T13:07:15.083Z",
+   "clave": "preadjudicada|2026-10-26",
    "objeto": "Correctivos edificio operativo, sobretecho, cañeros y alimentación radar - Aeropuerto de Posadas"
   },
   {
    "id": "l1vplra0-1ly47b8",
-   "fecha": "2026-11-17T14:27:52.776Z",
+   "objeto": "Construcción del Museo Provincial de la Olivicultura y el Aceto Balsámico, en la Estación Gutiérrez",
    "clave": "sobres_abiertos|2026-09-15",
-   "objeto": "Construcción del Museo Provincial de la Olivicultura y el Aceto Balsámico, en la Estación Gutiérrez"
+   "fecha": "2026-11-17T14:27:52.776Z"
   },
   {
    "id": "l1vrkjv4-qg5v4c",
-   "clave": "sobres_abiertos|2026-10-05",
    "objeto": "Construcción del paso bajo nivel en el cruce de la calle General Otero con las vías del Ferrocarril General Roca, Villa Domínico",
+   "clave": "sobres_abiertos|2026-10-05",
    "fecha": "2026-10-09T19:46:09.405Z"
   },
   {
    "id": "l1wa53hw-afr89u",
-   "fecha": "2026-11-24T14:18:07.629Z",
    "objeto": "Construcción de playón polideportivo cubierto en la Escuela Antonio Quaranta (Jáchal)",
-   "clave": "nueva|2026-10-29"
+   "clave": "nueva|2026-10-29",
+   "fecha": "2026-11-24T14:18:07.629Z"
   },
   {
    "id": "l1wusyme-dikxyo",
-   "clave": "adjudicada|2026-10-06",
    "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Centro de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración, repar",
+   "clave": "adjudicada|2026-10-06",
    "fecha": "2026-10-13T15:15:31.987Z"
   },
   {
    "id": "l1x9ik4f-1118n9p",
    "clave": "sobres_abiertos|2026-10-08",
-   "fecha": "2026-10-22T21:02:14.928Z",
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 6: Hospital de Odontología B. Quinquela Martín, Hospital "
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 6: Hospital de Odontología B. Quinquela Martín, Hospital ",
+   "fecha": "2026-10-22T21:02:14.928Z"
   },
   {
    "id": "l1y7sd2o-14gd1ag",
+   "clave": "adjudicada|2026-10-14",
    "objeto": "Optimización del Sistema de Agua Potable de Sierra Grande (nuevas cisternas, refuerzo de red y renovación de cañerías; incluye Playas Doradas)",
-   "fecha": "2026-11-11T19:32:31.431Z",
-   "clave": "adjudicada|2026-10-14"
+   "fecha": "2026-11-11T19:32:31.431Z"
   },
   {
    "id": "l1y892lm-t6bm5g",
-   "fecha": "2026-10-22T21:03:01.031Z",
+   "objeto": "Construcción de 24 unidades habitacionales (23 estándar + 1 adaptada para movilidad reducida) de 65 m² y dos dormitorios, con conexiones domiciliarias, en la Ma",
    "clave": "sobres_abiertos|2026-09-24",
-   "objeto": "Construcción de 24 unidades habitacionales (23 estándar + 1 adaptada para movilidad reducida) de 65 m² y dos dormitorios, con conexiones domiciliarias, en la Ma"
+   "fecha": "2026-10-22T21:03:01.031Z"
   },
   {
    "id": "l1yasjw4-vlm0wg",
-   "clave": "sobres_abiertos|2026-09-09",
    "objeto": "Pavimentación de calles Laprida (entre Italia y Sara Neira) y Mario Gatto (entre Laprida y Monseñor Tavella): renovación de cañerías de agua, red colectora cloa",
+   "clave": "sobres_abiertos|2026-09-09",
    "fecha": "2026-10-22T21:03:50.675Z"
   },
   {
    "id": "l2fbuyj-14k6c8",
-   "fecha": "2026-11-16T19:04:06.975Z",
    "objeto": "Construcción Unidad Servicio Penitenciario – Anexo Cipolletti",
+   "fecha": "2026-11-16T19:04:06.975Z",
    "clave": "adjudicada|2026-10-20"
   },
   {
    "id": "l2o8wm9-oqhpwt",
+   "fecha": "2026-10-22T21:04:20.517Z",
    "clave": "sobres_abiertos|2026-01-30",
-   "objeto": "Construcción del nuevo edificio de atención al público y oficinas administrativas del Servicio Eléctrico (1.928,26 m² en tres niveles)",
-   "fecha": "2026-10-22T21:04:20.517Z"
+   "objeto": "Construcción del nuevo edificio de atención al público y oficinas administrativas del Servicio Eléctrico (1.928,26 m² en tres niveles)"
   },
   {
    "id": "l2xxfjr-16ehes1",
-   "clave": "nueva|2026-10-28",
    "objeto": "Puesta en valor Plaza Gral. Güemes, B° El Cruce, 1ª Etapa",
-   "fecha": "2026-10-30T15:38:52.811Z"
+   "fecha": "2026-10-30T15:38:52.811Z",
+   "clave": "nueva|2026-10-28"
   },
   {
    "id": "l3337hh-103gyzt",
+   "clave": "sobres_abiertos|2026-11-18",
    "objeto": "Ampliación y refuerzo del sistema de agua potable de Villa Arelauquen y Los Coihues: tres cisternas, acueducto PEAD 110 mm y estación de rebombeo",
-   "fecha": "2026-11-19T14:05:38.145Z",
-   "clave": "sobres_abiertos|2026-11-18"
+   "fecha": "2026-11-19T14:05:38.145Z"
   },
   {
    "id": "l335vpg-15scuw",
    "clave": "sobres_abiertos|2026-10-13",
-   "objeto": "Refacción en Escuela N° 65 'Almirante Brown', Concordia",
-   "fecha": "2026-10-22T21:02:28.487Z"
+   "fecha": "2026-10-22T21:02:28.487Z",
+   "objeto": "Refacción en Escuela N° 65 'Almirante Brown', Concordia"
   },
   {
    "id": "l3c5lgt-1cj5hq9",
-   "objeto": "Remodelación y terminación de la Escuela N° 54 \"Carlos Sourigues\".",
+   "clave": "sobres_abiertos|2026-09-24",
    "fecha": "2026-11-16T19:04:10.304Z",
-   "clave": "sobres_abiertos|2026-09-24"
+   "objeto": "Remodelación y terminación de la Escuela N° 54 \"Carlos Sourigues\"."
   },
   {
    "id": "l3icid1-q9v7oh",
-   "objeto": "Construcción Costanera Centro de General Alvear, ribera del río Atuel: parque aéreo de aventura, paradores comerciales, SUM, infraestructura de servicios, calza",
+   "clave": "sobres_abiertos|2026-10-06",
    "fecha": "2026-10-09T19:29:16.453Z",
-   "clave": "sobres_abiertos|2026-10-06"
+   "objeto": "Construcción Costanera Centro de General Alvear, ribera del río Atuel: parque aéreo de aventura, paradores comerciales, SUM, infraestructura de servicios, calza"
   },
   {
    "id": "l3soxqm-1ah8ioe",
    "objeto": "Nuevo edificio de consultorios externos, remodelación de pabellones C y D y obras complementarias",
-   "clave": "adjudicada|2026-10-09",
-   "fecha": "2026-11-24T14:02:33.373Z"
+   "fecha": "2026-11-24T14:02:33.373Z",
+   "clave": "adjudicada|2026-10-09"
   },
   {
    "id": "l43i3a6-fqejik",
-   "clave": "sobres_abiertos|2026-10-28",
    "objeto": "Obra básica y calzada pavimentada de la Avenida Interurbana Río Colorado / Trenque Lauquen: nueva conexión Neuquén - Plottier de aprox. 4,5 km, incluye desagües",
-   "fecha": "2026-11-04T13:31:58.322Z"
+   "fecha": "2026-11-04T13:31:58.322Z",
+   "clave": "sobres_abiertos|2026-10-28"
   },
   {
    "id": "l4b9116-lmyxss",
+   "clave": "adjudicada|2026-10-22",
    "fecha": "2026-11-11T19:08:20.983Z",
-   "objeto": "Venta del 90% del paquete accionario de Agua y Saneamientos Argentinos S.A. (AySA), con obligaciones de inversión en infraestructura de agua potable y saneamien",
-   "clave": "adjudicada|2026-10-22"
+   "objeto": "Venta del 90% del paquete accionario de Agua y Saneamientos Argentinos S.A. (AySA), con obligaciones de inversión en infraestructura de agua potable y saneamien"
   },
   {
    "id": "l5f51un-1ggcdz9",
    "clave": "sobres_abiertos|2026-10-05",
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 2: Hospital de Gastroenterología Dr. Carlos B. Udaondo, H",
-   "fecha": "2026-10-22T21:02:47.466Z"
+   "fecha": "2026-10-22T21:02:47.466Z",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 2: Hospital de Gastroenterología Dr. Carlos B. Udaondo, H"
   },
   {
    "id": "l6b58sn-1tkeehj",
@@ -3731,26 +3731,26 @@
   {
    "id": "l6e5lng-stydf8",
    "clave": "sobres_abiertos|2026-10-21",
-   "fecha": "2026-11-16T19:04:34.016Z",
-   "objeto": "Ordenamiento vehicular Sector Este: consolidación de calles y estacionamientos - Campus FAVE (FCV - FCA)"
+   "objeto": "Ordenamiento vehicular Sector Este: consolidación de calles y estacionamientos - Campus FAVE (FCV - FCA)",
+   "fecha": "2026-11-16T19:04:34.016Z"
   },
   {
    "id": "l6npviq-1a5o468",
    "clave": "adjudicada|2026-04-28",
-   "objeto": "Caminería interna, Predio Victoria, Etapa 1, Línea Mitre",
-   "fecha": "2026-10-26T16:00:40.551Z"
+   "fecha": "2026-10-26T16:00:40.551Z",
+   "objeto": "Caminería interna, Predio Victoria, Etapa 1, Línea Mitre"
   },
   {
    "id": "l6z730h-oci5zz",
-   "clave": "sobres_abiertos|2026-09-29",
    "objeto": "Construcción de portal de ingreso, cerco e iluminación perimetral en el Centro de Rescate, Investigación e Interpretación de Fauna 'La Esmeralda'",
-   "fecha": "2026-11-24T14:18:30.444Z"
+   "fecha": "2026-11-24T14:18:30.444Z",
+   "clave": "sobres_abiertos|2026-09-29"
   },
   {
    "id": "l7ct830-1no4yjp",
-   "objeto": "Construcción de playón polideportivo cubierto en la Escuela Vélez Sarsfield (Iglesia)",
    "fecha": "2026-11-24T14:17:59.524Z",
-   "clave": "nueva|2026-10-29"
+   "clave": "nueva|2026-10-29",
+   "objeto": "Construcción de playón polideportivo cubierto en la Escuela Vélez Sarsfield (Iglesia)"
   },
   {
    "id": "l7df86d55-20895c",
@@ -3760,57 +3760,57 @@
   },
   {
    "id": "l7dff7348-42944d",
-   "clave": "adjudicada|2026-10-30",
    "objeto": "Construcción Gasoducto Ruta 14-17 (Gasoductos para el Desarrollo, Etapa 2): ~31 km de gasoducto troncal, listo para funcionar",
+   "clave": "adjudicada|2026-10-30",
    "fecha": "2026-11-16T18:54:44.903Z"
   },
   {
    "id": "l7e032cc4-754058",
-   "fecha": "2026-11-16T18:58:29.279Z",
    "clave": "adjudicada|2026-10-21",
+   "fecha": "2026-11-16T18:58:29.279Z",
    "objeto": "Construcción Gasoducto Sudoeste Lechero (Gasoductos para el Desarrollo, Etapa 2): abastecimiento a Colonia Rosa y Suardi y vinculación con Arrufó, Villa Trinida"
   },
   {
    "id": "l7mf48-87mgdj",
-   "objeto": "Servicio Integral de Redes Eléctricas y Prevención de Emergencias en Áreas de Integración Urbana de la CABA",
+   "clave": "nueva|2026-11-17",
    "fecha": "2026-11-24T13:22:39.817Z",
-   "clave": "nueva|2026-11-17"
+   "objeto": "Servicio Integral de Redes Eléctricas y Prevención de Emergencias en Áreas de Integración Urbana de la CABA"
   },
   {
    "id": "l7mjn9n-jh0o7x",
-   "clave": "sobres_abiertos|2026-10-26",
    "objeto": "Gestión, operación y mantenimiento integral del recurso físico de 16 establecimientos extrahospitalarios (Centros de Salud y Acción Comunitaria y una casa de me",
-   "fecha": "2026-11-16T18:54:16.783Z"
+   "fecha": "2026-11-16T18:54:16.783Z",
+   "clave": "sobres_abiertos|2026-10-26"
   },
   {
    "id": "l7n4ibj-h37w41",
-   "objeto": "Parque Solar Comunitario Híbrido Iglesia: parque fotovoltaico de 10 MWp con almacenamiento por baterías (BESS) de 30 MWh",
    "fecha": "2026-11-16T18:51:19.583Z",
-   "clave": "sobres_abiertos|2026-10-20"
+   "clave": "sobres_abiertos|2026-10-20",
+   "objeto": "Parque Solar Comunitario Híbrido Iglesia: parque fotovoltaico de 10 MWp con almacenamiento por baterías (BESS) de 30 MWh"
   },
   {
    "id": "l7p8x2k-1ke4ptq",
-   "fecha": "2026-10-22T21:04:12.385Z",
    "clave": "sobres_abiertos|2026-04-30",
-   "objeto": "Obra de Readecuación Funcional de las Oficinas para el Personal Técnico del E.P.R.E. - Etapa I (refacciones última planta, Mendoza 50 Sur)"
+   "objeto": "Obra de Readecuación Funcional de las Oficinas para el Personal Técnico del E.P.R.E. - Etapa I (refacciones última planta, Mendoza 50 Sur)",
+   "fecha": "2026-10-22T21:04:12.385Z"
   },
   {
    "id": "l889d04-1mm1971",
+   "objeto": "Construcción Microestadio Municipal - Municipio de Pila",
    "clave": "adjudicada|2026-10-23",
-   "fecha": "2026-11-16T19:05:11.344Z",
-   "objeto": "Construcción Microestadio Municipal - Municipio de Pila"
+   "fecha": "2026-11-16T19:05:11.344Z"
   },
   {
    "id": "l8uubzh-7n2m87",
-   "fecha": "2026-11-24T13:43:27.992Z",
    "objeto": "Colector Norte Olavarría",
+   "fecha": "2026-11-24T13:43:27.992Z",
    "clave": "adjudicada|2026-11-13"
   },
   {
    "id": "l93etv0-g84c3m",
-   "clave": "adjudicada|2026-10-06",
    "objeto": "Concesión de obra pública por peaje (Ley 17.520) del Tramo Centro-Norte de la Red Federal de Concesiones — Etapa III: construcción, explotación, administración,",
-   "fecha": "2026-10-13T15:05:11.523Z"
+   "fecha": "2026-10-13T15:05:11.523Z",
+   "clave": "adjudicada|2026-10-06"
   },
   {
    "id": "l961imn-eoeegm",
@@ -3820,123 +3820,123 @@
   },
   {
    "id": "l9hikr7-1ee5m7f",
+   "clave": "adjudicada|2026-10-14",
    "fecha": "2026-11-18T20:24:22.512Z",
-   "objeto": "Restitución del Río San Juan y obras complementarias del Proyecto Hidroenergético El Tambolar",
-   "clave": "adjudicada|2026-10-14"
+   "objeto": "Restitución del Río San Juan y obras complementarias del Proyecto Hidroenergético El Tambolar"
   },
   {
    "id": "l9iz732-1bwy1g",
-   "fecha": "2026-11-24T13:07:47.443Z",
    "objeto": "Construcción del Muelle Militar de la Base Naval Integrada Ushuaia",
+   "fecha": "2026-11-24T13:07:47.443Z",
    "clave": "sobres_abiertos|2026-11-20"
   },
   {
    "id": "la1lzm3-7ulq5x",
    "clave": "preadjudicada|2026-10-21",
-   "objeto": "Remodelación integral del edificio operativo y torre de control (TWR) del Aeropuerto de Santa Rosa, La Pampa",
-   "fecha": "2026-11-16T19:05:16.064Z"
+   "fecha": "2026-11-16T19:05:16.064Z",
+   "objeto": "Remodelación integral del edificio operativo y torre de control (TWR) del Aeropuerto de Santa Rosa, La Pampa"
   },
   {
    "id": "la8ycv3-nq54mf",
-   "fecha": "2026-11-16T18:54:05.112Z",
+   "clave": "sobres_abiertos|2026-03-19",
    "objeto": "Ampliación de consultorios externos, laboratorio central y finalización del servicio de imágenes",
-   "clave": "sobres_abiertos|2026-03-19"
+   "fecha": "2026-11-16T18:54:05.112Z"
   },
   {
    "id": "lakoqbb-oupecz",
    "clave": "sobres_abiertos|2026-10-06",
-   "objeto": "Obra: Centro de Salud - Nuevo Edificio, Barrio Procrear, Zapala - Programa de Desarrollo Urbano y Mejora del Hábitat en la Provincia del Neuquén (AR-L1420 - BID",
-   "fecha": "2026-10-09T19:44:07.341Z"
+   "fecha": "2026-10-09T19:44:07.341Z",
+   "objeto": "Obra: Centro de Salud - Nuevo Edificio, Barrio Procrear, Zapala - Programa de Desarrollo Urbano y Mejora del Hábitat en la Provincia del Neuquén (AR-L1420 - BID"
   },
   {
    "id": "lavbvln-1yqj3zp",
-   "clave": "sobres_abiertos|2026-09-30",
    "objeto": "Restauración y puesta en valor del Solar Histórico Hacienda del Libertador, 1ª etapa",
-   "fecha": "2026-10-22T21:02:55.605Z"
+   "fecha": "2026-10-22T21:02:55.605Z",
+   "clave": "sobres_abiertos|2026-09-30"
   },
   {
    "id": "lc910js-1etaidi",
    "objeto": "Refuerzo y mejora del funcionamiento de la red de distribución de agua potable Área Centro, calle Alem entre Mengelle y Córdoba, Cipolletti",
-   "clave": "sobres_abiertos|2026-10-16",
-   "fecha": "2026-10-22T21:02:04.071Z"
+   "fecha": "2026-10-22T21:02:04.071Z",
+   "clave": "sobres_abiertos|2026-10-16"
   },
   {
    "id": "lcekv5o-c0atks",
-   "fecha": "2026-11-17T14:29:08.576Z",
+   "clave": "preadjudicada|2026-10-22",
    "objeto": "Remodelación integral y ampliación del centro quirúrgico y otros servicios en el pabellón Mouras - Hospital General de Agudos José M. Penna",
-   "clave": "preadjudicada|2026-10-22"
+   "fecha": "2026-11-17T14:29:08.576Z"
   },
   {
    "id": "lcxkbgq-vu8ba0",
+   "objeto": "Recuperación Urbana - Parque Ribereño - Partido de Berazategui - Proyecto de Apoyo a la Gestión Integral de la Cuenca del Río Salado, Componente 4",
    "clave": "adjudicada|2026-10-14",
-   "fecha": "2026-10-26T16:00:44.966Z",
-   "objeto": "Recuperación Urbana - Parque Ribereño - Partido de Berazategui - Proyecto de Apoyo a la Gestión Integral de la Cuenca del Río Salado, Componente 4"
+   "fecha": "2026-10-26T16:00:44.966Z"
   },
   {
    "id": "ld03bda-9way2e",
-   "clave": "sobres_abiertos|2026-11-04",
    "objeto": "Sistema de tratamiento de efluentes cloacales, Escuela Primaria N° 68, Contralmirante Martín Guerrico",
-   "fecha": "2026-11-06T13:19:24.351Z"
+   "fecha": "2026-11-06T13:19:24.351Z",
+   "clave": "sobres_abiertos|2026-11-04"
   },
   {
    "id": "ldeyzdk-1jpiwp0",
-   "fecha": "2026-11-03T20:04:09.263Z",
+   "objeto": "Pavimentación Callejones de Gingins y Torres, San Martín de los Andes - obra que comprende la pavimentación de dos callejones que integran el acceso alternativo",
    "clave": "sobres_abiertos|2026-10-27",
-   "objeto": "Pavimentación Callejones de Gingins y Torres, San Martín de los Andes - obra que comprende la pavimentación de dos callejones que integran el acceso alternativo"
+   "fecha": "2026-11-03T20:04:09.263Z"
   },
   {
    "id": "ldh8oun-1bold7v",
    "fecha": "2026-11-24T13:16:31.890Z",
-   "objeto": "Ampliación y remodelación de la torre de control del Aeropuerto de San Fernando",
-   "clave": "adjudicada|2026-11-18"
+   "clave": "adjudicada|2026-11-18",
+   "objeto": "Ampliación y remodelación de la torre de control del Aeropuerto de San Fernando"
   },
   {
    "id": "ldl1use-1ioibzg",
    "clave": "sobres_abiertos|2026-10-13",
-   "objeto": "Recambio de cubierta y reparaciones en Escuela N° 92 'Congreso de Tucumán', Concepción del Uruguay",
-   "fecha": "2026-10-22T21:02:23.071Z"
+   "fecha": "2026-10-22T21:02:23.071Z",
+   "objeto": "Recambio de cubierta y reparaciones en Escuela N° 92 'Congreso de Tucumán', Concepción del Uruguay"
   },
   {
    "id": "ldrlxvc-1j5hriq",
-   "fecha": "2026-10-22T21:03:28.975Z",
    "objeto": "Pavimento a nivel definitivo Barrio Unión, Etapa 1 (34 cuadras)",
+   "fecha": "2026-10-22T21:03:28.975Z",
    "clave": "sobres_abiertos|2026-09-17"
   },
   {
    "id": "lew7q6p-60srih",
+   "fecha": "2026-10-22T21:03:18.127Z",
    "clave": "sobres_abiertos|2026-09-23",
-   "objeto": "Sistema C.Re.Ma. 2022 - Malla 304: obras de recuperación y mantenimiento en las Rutas Nacionales N° 38 y N° 79, provincia de La Rioja",
-   "fecha": "2026-10-22T21:03:18.127Z"
+   "objeto": "Sistema C.Re.Ma. 2022 - Malla 304: obras de recuperación y mantenimiento en las Rutas Nacionales N° 38 y N° 79, provincia de La Rioja"
   },
   {
    "id": "lfedpbs-11nokvz",
-   "clave": "preadjudicada|2026-09-30",
    "objeto": "Finalización Red de Gas Bº Islas Malvinas - Vidriera 1, Allen",
+   "clave": "preadjudicada|2026-09-30",
    "fecha": "2026-11-16T19:04:11.647Z"
   },
   {
    "id": "lflzcc-llg6q",
+   "clave": "sobres_abiertos|2026-10-07",
    "fecha": "2026-11-16T19:02:25.152Z",
-   "objeto": "Red cloacal Barrio Hipólito Yrigoyen - Etapa II",
-   "clave": "sobres_abiertos|2026-10-07"
+   "objeto": "Red cloacal Barrio Hipólito Yrigoyen - Etapa II"
   },
   {
    "id": "lg1d6o4-vyod6s",
+   "fecha": "2026-10-30T15:38:59.076Z",
    "clave": "nueva|2026-10-28",
-   "objeto": "Construcción de 2 aulas - Escuela N° 4.332, anexo Pin Huet",
-   "fecha": "2026-10-30T15:38:59.076Z"
+   "objeto": "Construcción de 2 aulas - Escuela N° 4.332, anexo Pin Huet"
   },
   {
    "id": "lg3uszl-wccmif",
-   "fecha": "2026-10-22T21:04:09.665Z",
    "objeto": "Reemplazo del colector cloacal de calle Naciones Unidas, zona norte de Cipolletti: 240 metros de cañería nueva, demolición y reconstrucción de pavimento, cuatro",
-   "clave": "preadjudicada|2026-07-23"
+   "clave": "preadjudicada|2026-07-23",
+   "fecha": "2026-10-22T21:04:09.665Z"
   },
   {
    "id": "lhdlkwe-1n9ljtg",
-   "objeto": "Consolidación Parque Urbano León Gallo (incluye vestuarios y Mercado Bonaerense)",
+   "clave": "adjudicada|2026-03-02",
    "fecha": "2026-10-26T16:01:11.501Z",
-   "clave": "adjudicada|2026-03-02"
+   "objeto": "Consolidación Parque Urbano León Gallo (incluye vestuarios y Mercado Bonaerense)"
   },
   {
    "id": "lhq84xv-1gr7dcl",
@@ -3946,57 +3946,57 @@
   },
   {
    "id": "lhr3h84-1vqqmzy",
-   "objeto": "Recuperación Urbana, Arroyo Güemes, Partido de General San Martín (red pluvial, red vial y puentes, alumbrado, solados, forestación y equipamiento urbano)",
+   "fecha": "2026-11-24T15:08:31.848Z",
    "clave": "sobres_abiertos|2026-09-09",
-   "fecha": "2026-11-24T15:08:31.848Z"
+   "objeto": "Recuperación Urbana, Arroyo Güemes, Partido de General San Martín (red pluvial, red vial y puentes, alumbrado, solados, forestación y equipamiento urbano)"
   },
   {
    "id": "lhvvgmu-k19buy",
-   "clave": "sobres_abiertos|2026-09-21",
    "objeto": "Reparación de 7,5 km del paso urbano de la Ruta Nacional N° 33, tramo El Cholo",
-   "fecha": "2026-10-22T21:03:23.555Z"
+   "fecha": "2026-10-22T21:03:23.555Z",
+   "clave": "sobres_abiertos|2026-09-21"
   },
   {
    "id": "liodr5s-1l44s1f",
-   "clave": "adjudicada|2026-11-10",
    "objeto": "Construcción Gasoducto Ruta 20 - Gasoductos para el Desarrollo, Etapa N° 2: ejecución y puesta en marcha 'listo para funcionar' del Gasoducto Troncal Ruta 20 (a",
+   "clave": "adjudicada|2026-11-10",
    "fecha": "2026-11-13T14:17:13.823Z"
   },
   {
    "id": "litsut2-ynph6s",
-   "fecha": "2026-11-03T20:14:56.534Z",
    "objeto": "Construcción del sistema de desagües pluviales: más de 1.000 metros de conductos subterráneos, canal a cielo abierto y cruce de la Ruta Nacional 158",
+   "fecha": "2026-11-03T20:14:56.534Z",
    "clave": "sin_novedad|2026-09-01"
   },
   {
    "id": "lj3km1e-1t4vs6y",
-   "fecha": "2026-10-22T21:02:52.895Z",
    "clave": "sobres_abiertos|2026-09-30",
+   "fecha": "2026-10-22T21:02:52.895Z",
    "objeto": "Construcción de 10 viviendas (dúplex), infraestructura y plan de reasentamiento en los barrios Pacífica, Morro y Juvenil"
   },
   {
    "id": "lj4artj-1wdm0nj",
-   "fecha": "2026-11-24T14:18:17.252Z",
    "objeto": "Ordenamiento vehicular Sector Este: consolidación de calles y estacionamientos - Campus FAVE (FCV - FCA)",
-   "clave": "sobres_abiertos|2026-10-21"
+   "clave": "sobres_abiertos|2026-10-21",
+   "fecha": "2026-11-24T14:18:17.252Z"
   },
   {
    "id": "ljijb1t-1908c2n",
    "objeto": "Nueva reserva de agua en Quinta 51: cisterna de polietileno de alta densidad de 26 m³ mínimo para 25 familias",
-   "fecha": "2026-11-17T14:33:09.104Z",
-   "clave": "preadjudicada|2026-09-28"
+   "clave": "preadjudicada|2026-09-28",
+   "fecha": "2026-11-17T14:33:09.104Z"
   },
   {
    "id": "ljne518-1doqmbi",
-   "clave": "preadjudicada|2026-10-28",
    "fecha": "2026-10-30T14:37:48.884Z",
+   "clave": "preadjudicada|2026-10-28",
    "objeto": "Recuperación de fachadas, impermeabilización y recambio de membrana asfáltica - Barrio Comandante Luis Piedrabuena"
   },
   {
    "id": "ljsmumw-nfelou",
-   "clave": "adjudicada|2026-11-03",
+   "objeto": "Regularización de la instalación interna de gas del Edificio Tridente del Hospital Dr. Ramón Carrillo, San Carlos de Bariloche",
    "fecha": "2026-11-16T19:03:12.856Z",
-   "objeto": "Regularización de la instalación interna de gas del Edificio Tridente del Hospital Dr. Ramón Carrillo, San Carlos de Bariloche"
+   "clave": "adjudicada|2026-11-03"
   },
   {
    "id": "lkios0n-drbj61",
@@ -4007,74 +4007,74 @@
   {
    "id": "ll74mc8-wjfrz0",
    "clave": "sobres_abiertos|2026-10-13",
-   "objeto": "Reparaciones varias en C.P.E.F. N° 3 'Profesor Hugo La Nasa', Concepción del Uruguay",
-   "fecha": "2026-10-22T21:02:25.781Z"
+   "fecha": "2026-10-22T21:02:25.781Z",
+   "objeto": "Reparaciones varias en C.P.E.F. N° 3 'Profesor Hugo La Nasa', Concepción del Uruguay"
   },
   {
    "id": "ll7bi9u-1huevoa",
    "clave": "sobres_abiertos|2026-09-15",
-   "objeto": "Pavimentación de las calles Batilana y Otazúa (sector El Chacay): 601 metros lineales / 8.000 m2, con ciclovía, dársenas de estacionamiento, desagües pluviales ",
-   "fecha": "2026-10-22T21:03:42.542Z"
+   "fecha": "2026-10-22T21:03:42.542Z",
+   "objeto": "Pavimentación de las calles Batilana y Otazúa (sector El Chacay): 601 metros lineales / 8.000 m2, con ciclovía, dársenas de estacionamiento, desagües pluviales "
   },
   {
    "id": "lma4goq-85fwh2",
-   "clave": "sobres_abiertos|2026-10-28",
    "objeto": "Ampliación de cocina, comedor y sanitarios en Escuela Primaria N° 52 y Secundaria N° 15 'Provincia de Córdoba'",
+   "clave": "sobres_abiertos|2026-10-28",
    "fecha": "2026-11-16T19:03:09.704Z"
   },
   {
    "id": "lmb10ss-q7jg03",
-   "clave": "sobres_abiertos|2026-11-06",
    "objeto": "Plan de adecuación de condiciones de seguridad operativa en vías, aparatos de vía (ADV) y pasos a nivel (PANs) - Línea Sarmiento",
+   "clave": "sobres_abiertos|2026-11-06",
    "fecha": "2026-11-24T14:18:22.180Z"
   },
   {
    "id": "lmsh8zk-d5gig2",
-   "fecha": "2026-11-18T14:47:28.105Z",
    "clave": "preadjudicada|2026-09-28",
+   "fecha": "2026-11-18T14:47:28.105Z",
    "objeto": "Ampliación Red de Gas Bº Otto Krause, Chichinales"
   },
   {
    "id": "lmxth55-u9aay9",
-   "fecha": "2026-11-16T18:49:41.127Z",
    "objeto": "Mejoramiento de aprox. 28 km de la Ruta Nacional 40 Norte, tramo Tucunuco - San Roque (Jáchal, San Juan): ensanche, pavimentación, banquinas y drenaje",
+   "fecha": "2026-11-16T18:49:41.127Z",
    "clave": "adjudicada|2026-11-16"
   },
   {
    "id": "ln1db0d-1mnalfv",
    "fecha": "2026-10-22T21:02:17.640Z",
-   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 5: Hospital de Odontología Dr. Ramón Carrillo, Hospital d",
-   "clave": "sobres_abiertos|2026-10-08"
+   "clave": "sobres_abiertos|2026-10-08",
+   "objeto": "Gestión, operación y mantenimiento integral del recurso físico, edificios e instalaciones del Grupo N° 5: Hospital de Odontología Dr. Ramón Carrillo, Hospital d"
   },
   {
    "id": "ln7lyqm-1yapejo",
-   "objeto": "Construcción de un nuevo Centro Deportivo Comunitario en San Patricio del Chañar",
+   "fecha": "2026-10-26T16:00:49.382Z",
    "clave": "adjudicada|2026-10-09",
-   "fecha": "2026-10-26T16:00:49.382Z"
+   "objeto": "Construcción de un nuevo Centro Deportivo Comunitario en San Patricio del Chañar"
   },
   {
    "id": "lnaq4at-qak2s7",
-   "fecha": "2026-10-22T21:04:06.952Z",
+   "clave": "sobres_abiertos|2026-08-13",
    "objeto": "Estación Transformadora Mendoza Norte 220/132 kV y obras complementarias (~11,7 km de línea aérea doble terna 132 kV y ~850 m de cable subterráneo hasta ET Las ",
-   "clave": "sobres_abiertos|2026-08-13"
+   "fecha": "2026-10-22T21:04:06.952Z"
   },
   {
    "id": "loiwqb4-15sgha9",
-   "clave": "adjudicada|2026-11-03",
+   "objeto": "Remodelación integral edificio ACC, edificio de potencia, edificio simulador, edificio operativo, TWR y nueva caseta PSA - Comodoro Rivadavia",
    "fecha": "2026-11-11T19:36:01.991Z",
-   "objeto": "Remodelación integral edificio ACC, edificio de potencia, edificio simulador, edificio operativo, TWR y nueva caseta PSA - Comodoro Rivadavia"
+   "clave": "adjudicada|2026-11-03"
   },
   {
    "id": "lom1g8m-197tr9a",
+   "fecha": "2026-11-13T15:47:51.598Z",
    "clave": "adjudicada|2026-10-15",
-   "objeto": "Puesta en Valor Casa Ramón Carrillo y Centro de Capacitación de Salud - Villa Antares",
-   "fecha": "2026-11-13T15:47:51.598Z"
+   "objeto": "Puesta en Valor Casa Ramón Carrillo y Centro de Capacitación de Salud - Villa Antares"
   },
   {
    "id": "lpdq898-fm8ij0",
+   "clave": "sobres_abiertos|2026-03-03",
    "fecha": "2026-10-22T21:04:17.802Z",
-   "objeto": "Obra \"45 Departamentos e Infraestructura Complejo El Carmen\" (demanda libre)",
-   "clave": "sobres_abiertos|2026-03-03"
+   "objeto": "Obra \"45 Departamentos e Infraestructura Complejo El Carmen\" (demanda libre)"
   },
   {
    "id": "lqgrwd0-1d0rher",
@@ -4084,26 +4084,26 @@
   },
   {
    "id": "lqx2ee4-dndly0",
+   "objeto": "Desvío de tránsito pesado RP 91, segunda etapa - Renglón 2: circunvalación de Serodino con dos rotondas (losas de hormigón, iluminación LED, señalización)",
    "fecha": "2026-11-24T13:12:16.395Z",
-   "clave": "adjudicada|2026-11-19",
-   "objeto": "Desvío de tránsito pesado RP 91, segunda etapa - Renglón 2: circunvalación de Serodino con dos rotondas (losas de hormigón, iluminación LED, señalización)"
+   "clave": "adjudicada|2026-11-19"
   },
   {
    "id": "lqyzia1-1yzds4t",
-   "fecha": "2026-11-04T13:55:50.809Z",
    "clave": "sobres_abiertos|2026-11-03",
+   "fecha": "2026-11-04T13:55:50.809Z",
    "objeto": "Colector Infanta Isabel - Colectora Máxima Noreste, Primera Etapa"
   },
   {
    "id": "lrsmikt-2monll",
+   "clave": "sin_novedad|2026-08-20",
    "fecha": "2026-11-03T20:17:00.822Z",
-   "objeto": "Rehabilitación de pista, rodaje y plataforma del Aeropuerto Internacional \"Gobernador Ramón Trejo Noel\"",
-   "clave": "sin_novedad|2026-08-20"
+   "objeto": "Rehabilitación de pista, rodaje y plataforma del Aeropuerto Internacional \"Gobernador Ramón Trejo Noel\""
   },
   {
    "id": "ls5w8ph-c05z1n",
-   "clave": "sobres_abiertos|2026-08-13",
    "fecha": "2026-10-22T21:04:04.241Z",
+   "clave": "sobres_abiertos|2026-08-13",
    "objeto": "Construcción Estación Transformadora Mendoza Norte 220/132 kV y obras complementarias"
   },
   {
@@ -4114,45 +4114,45 @@
   },
   {
    "id": "lsingic-v97xa5",
-   "fecha": "2026-11-24T14:17:40.348Z",
    "objeto": "Adquisición e instalación de juegos temáticos en el Parque Lineal Medardo Morelli",
+   "fecha": "2026-11-24T14:17:40.348Z",
    "clave": "sobres_abiertos|2026-11-12"
   },
   {
    "id": "lt6g064-z4a1qm",
+   "objeto": "Proyecto de mejora de la accesibilidad urbana y ordenamiento vial en el entorno del Hospital Centenario de Gualeguaychú",
    "clave": "sobres_abiertos|2026-11-18",
-   "fecha": "2026-11-24T15:39:26.485Z",
-   "objeto": "Proyecto de mejora de la accesibilidad urbana y ordenamiento vial en el entorno del Hospital Centenario de Gualeguaychú"
+   "fecha": "2026-11-24T15:39:26.485Z"
   },
   {
    "id": "ltmzjfm-iyvmgk",
-   "fecha": "2026-11-16T18:59:15.360Z",
    "objeto": "Provisión e instalación de ascensores en las estaciones Scalabrini Ortiz y Agüero, Línea D de la Red de Subterráneos de Buenos Aires (2 ascensores por estación)",
+   "fecha": "2026-11-16T18:59:15.360Z",
    "clave": "sobres_abiertos|2026-09-08"
   },
   {
    "id": "lttndhu-da0cxk",
-   "clave": "adjudicada|2026-10-26",
    "objeto": "Mejoramiento de desagües pluviales de Cipolletti en tres cuencas: Vélez Sarsfield, Naciones Unidas y Paso de los Libres, para reducir inundaciones",
-   "fecha": "2026-10-26T15:31:49.880Z"
+   "fecha": "2026-10-26T15:31:49.880Z",
+   "clave": "adjudicada|2026-10-26"
   },
   {
    "id": "lu2vj5u-18xm4sm",
-   "fecha": "2026-10-22T21:04:15.094Z",
+   "objeto": "Ejecución de 20 departamentos para la Asociación del Personal Legislativo (APL) Jujuy, barrio Alto Comedero",
    "clave": "sobres_abiertos|2026-03-03",
-   "objeto": "Ejecución de 20 departamentos para la Asociación del Personal Legislativo (APL) Jujuy, barrio Alto Comedero"
+   "fecha": "2026-10-22T21:04:15.094Z"
   },
   {
    "id": "lum5qhj-y6tfuz",
-   "fecha": "2026-11-16T19:02:45.464Z",
    "objeto": "Refacción de cubierta de techos y construcción de escalera de emergencia – Escuela Primaria N° 16",
-   "clave": "adjudicada|2026-10-30"
+   "clave": "adjudicada|2026-10-30",
+   "fecha": "2026-11-16T19:02:45.464Z"
   },
   {
    "id": "lv24qyr-1e026s1",
    "clave": "adjudicada|2026-08-24",
-   "objeto": "Concesión por peaje del corredor de la Ruta Nacional 16 en Chaco (~211 km, desde el acceso al Puente General Belgrano hasta el empalme con la Ruta Nacional 89 e",
-   "fecha": "2026-10-09T19:31:17.845Z"
+   "fecha": "2026-10-09T19:31:17.845Z",
+   "objeto": "Concesión por peaje del corredor de la Ruta Nacional 16 en Chaco (~211 km, desde el acceso al Puente General Belgrano hasta el empalme con la Ruta Nacional 89 e"
   },
   {
    "id": "lvf6e0n-tdbjb5",
@@ -4162,15 +4162,15 @@
   },
   {
    "id": "lw5ofba-66wy48",
-   "clave": "sobres_abiertos|2026-10-23",
    "fecha": "2026-11-16T18:48:39.664Z",
+   "clave": "sobres_abiertos|2026-10-23",
    "objeto": "Contratación de servicios integrales de recolección de residuos, higiene urbana y prestaciones conexas por 96 meses"
   },
   {
    "id": "lw7b77m-189a3ug",
-   "fecha": "2026-11-16T18:58:52.256Z",
    "objeto": "Remodelación integral de centro obstétrico, internaciones y áreas complementarias en los pabellones IV y II del Hospital General de Agudos Parmenio T. Piñero",
-   "clave": "sobres_abiertos|2026-11-04"
+   "clave": "sobres_abiertos|2026-11-04",
+   "fecha": "2026-11-16T18:58:52.256Z"
   },
   {
    "id": "lw8v9g-1lszukq",
@@ -4181,62 +4181,62 @@
   {
    "id": "lwj29ii-uxh6y0",
    "clave": "sobres_abiertos|2026-10-30",
-   "objeto": "Desagües pluviales Barrio Los Cachorros y Derqui",
-   "fecha": "2026-11-11T17:52:30.071Z"
+   "fecha": "2026-11-11T17:52:30.071Z",
+   "objeto": "Desagües pluviales Barrio Los Cachorros y Derqui"
   },
   {
    "id": "lx2tu5-36y7jx",
+   "clave": "sobres_abiertos|2026-09-01",
    "fecha": "2026-11-03T20:15:04.749Z",
-   "objeto": "Construcción de alcantarilla sobre calle 6 de Caballería, entre Monseñor D'Andrea y Rocamora (barrio Parque Río Uruguay / El Arenal), Plan de Infraestructura y ",
-   "clave": "sobres_abiertos|2026-09-01"
+   "objeto": "Construcción de alcantarilla sobre calle 6 de Caballería, entre Monseñor D'Andrea y Rocamora (barrio Parque Río Uruguay / El Arenal), Plan de Infraestructura y "
   },
   {
    "id": "lxbmggw-7y4uu",
    "clave": "preadjudicada|2026-10-23",
-   "objeto": "Ordenamiento vial, conectividad, ampliación de capacidad y seguridad en Av. Presidente Juan Domingo Perón, Cipolletti",
-   "fecha": "2026-10-30T17:12:53.292Z"
+   "fecha": "2026-10-30T17:12:53.292Z",
+   "objeto": "Ordenamiento vial, conectividad, ampliación de capacidad y seguridad en Av. Presidente Juan Domingo Perón, Cipolletti"
   },
   {
    "id": "lxlcl3g-ql7xvd",
    "objeto": "Segunda etapa de refuerzos en losas - Escuela Industrial Superior (EIS)",
-   "fecha": "2026-11-11T18:23:42.800Z",
-   "clave": "adjudicada|2026-10-26"
+   "clave": "adjudicada|2026-10-26",
+   "fecha": "2026-11-11T18:23:42.800Z"
   },
   {
    "id": "lxr96h8-13ktlcm",
-   "fecha": "2026-10-22T21:03:58.812Z",
+   "objeto": "Obra de ampliación del Polideportivo Polo Educativo Mataderos (D.E. N° 20), Murguiondo 2151",
    "clave": "preadjudicada|2026-09-01",
-   "objeto": "Obra de ampliación del Polideportivo Polo Educativo Mataderos (D.E. N° 20), Murguiondo 2151"
+   "fecha": "2026-10-22T21:03:58.812Z"
   },
   {
    "id": "lxxyuip-mezxf9",
-   "clave": "sobres_abiertos|2026-09-17",
    "objeto": "Demolición del puente existente y construcción de un nuevo puente carretero sobre el río Salado, más remodelación de accesos y travesía urbana de la Ruta Provin",
+   "clave": "sobres_abiertos|2026-09-17",
    "fecha": "2026-10-22T21:03:31.679Z"
   },
   {
    "id": "lytxonc-1iiovzc",
+   "clave": "preadjudicada|2026-10-06",
    "fecha": "2026-11-16T18:48:59.087Z",
-   "objeto": "Plan Director de Agua Potable de General Roca: nueva cisterna, ampliación de la planta potabilizadora de Stefenelli (+50% de capacidad de producción) y ampliaci",
-   "clave": "preadjudicada|2026-10-06"
+   "objeto": "Plan Director de Agua Potable de General Roca: nueva cisterna, ampliación de la planta potabilizadora de Stefenelli (+50% de capacidad de producción) y ampliaci"
   },
   {
    "id": "lz1bhdz-1m7nctl",
    "clave": "sobres_abiertos|2026-08-25",
-   "objeto": "Elaboración del proyecto de modernización del dique Ballester",
-   "fecha": "2026-11-03T20:15:18.957Z"
+   "fecha": "2026-11-03T20:15:18.957Z",
+   "objeto": "Elaboración del proyecto de modernización del dique Ballester"
   },
   {
    "id": "lz6y6lb-19ivief",
-   "clave": "sobres_abiertos|2026-10-20",
    "objeto": "Gestión, operación y mantenimiento integral del recurso físico de 17 establecimientos extrahospitalarios (casas de medio camino y Centros de Salud y Acción Comu",
+   "clave": "sobres_abiertos|2026-10-20",
    "fecha": "2026-11-13T15:52:14.006Z"
   },
   {
    "id": "lz888x4-eiu32s",
    "clave": "sobres_abiertos|2026-11-05",
-   "objeto": "Ejecución de infraestructura para la provisión de servicios a 302 lotes en Viedma (Programa Provincial Río Negro Suelo Urbano, Ley 5.474, Decreto 877/2026)",
-   "fecha": "2026-11-11T17:51:45.207Z"
+   "fecha": "2026-11-11T17:51:45.207Z",
+   "objeto": "Ejecución de infraestructura para la provisión de servicios a 302 lotes en Viedma (Programa Provincial Río Negro Suelo Urbano, Ley 5.474, Decreto 877/2026)"
   },
   {
    "id": "lzdpokj-1u32v7z",
@@ -4247,14 +4247,14 @@
   {
    "id": "lzrgilk-gflp11",
    "clave": "adjudicada|2026-10-21",
-   "objeto": "Remodelación integral de laboratorios y consultorios en diferentes pabellones del Hospital de Infecciosas Francisco J. Muñiz, con provisión de materiales, equip",
-   "fecha": "2026-10-26T16:00:36.134Z"
+   "fecha": "2026-10-26T16:00:36.134Z",
+   "objeto": "Remodelación integral de laboratorios y consultorios en diferentes pabellones del Hospital de Infecciosas Francisco J. Muñiz, con provisión de materiales, equip"
   },
   {
    "id": "lztfqo-109jihq",
-   "clave": "sobres_abiertos|2026-09-10",
    "objeto": "Ejecución para refuerzo de red de agua potable zona noreste de Allen",
-   "fecha": "2026-10-22T21:03:45.254Z"
+   "fecha": "2026-10-22T21:03:45.254Z",
+   "clave": "sobres_abiertos|2026-09-10"
   }
  ]
 }
