@@ -1,19 +1,19 @@
 {
  "radar": {
-  "items": 1193,
+  "items": 1198,
   "personas": 142,
-  "generado": "2026-11-30T12:11:00-03:00",
-  "codigo_actualizado": false
+  "generado": "2026-11-30T15:14:00-03:00",
+  "codigo_actualizado": true
  },
  "memoria": {
-  "licitaciones": 1608,
+  "licitaciones": 1613,
   "contactos": 19,
   "personas": 2,
   "fuentes": 25,
   "config": 11
  },
- "publicado": "2026-11-30T15:11:22+00:00",
- "radar_codigo": "1cec04bf4cde282c",
+ "publicado": "2026-11-30T18:22:32+00:00",
+ "radar_codigo": "25532891eff0288e",
  "memoria_codigo": "77eba6cfe13778e4",
  "avisos": [],
  "memoria_html": {
