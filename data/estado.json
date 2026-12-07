@@ -3,7 +3,7 @@
   "items": 1564,
   "personas": 142,
   "generado": "2026-12-07T10:48:00-03:00",
-  "codigo_actualizado": false
+  "codigo_actualizado": true
  },
  "memoria": {
   "licitaciones": 1994,
@@ -12,8 +12,8 @@
   "fuentes": 27,
   "config": 12
  },
- "publicado": "2026-12-07T13:49:06+00:00",
- "radar_codigo": "f4d36f7c731ecd9d",
+ "publicado": "2026-12-07T14:14:06+00:00",
+ "radar_codigo": "805cdd4a92c6409e",
  "memoria_codigo": "77eba6cfe13778e4",
  "avisos": [],
  "memoria_html": {
