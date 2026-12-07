@@ -475,6 +475,7 @@ function tagsFor(x){
   const fa=parseD(x.fecha_apertura), t=[];
   if(fa){ const soon=x.categoria==='abierta' && (fa.d-today)/864e5<=7 && fa.d>=today;
     t.push(`<span class="tag${soon?' soon':''}">Apertura ${fa.txt} · ${rel(fa.d)}</span>`);} else t.push(`<span class="tag">Apertura sin fecha publicada</span>`);
+  if(!isNov(x)) t.push(`<span class="tag" title="Fecha en que la licitación entró al radar">Ingresó al radar ${ingTxt(x)}</span>`);
   if(x.categoria==='abierta'){ const L=llamadoInfo(x);
     t.push(L?`<span class="tag" title="${esc((L.acto?L.acto+' · ':'')+(L.de==='aviso'?'Fecha del aviso oficial de llamado':'Fecha del acto de llamado'))}">Llamado ${L.f.long.split(' · ')[0]}</span>`:`<span class="tag">Fecha de llamado sin relevar</span>`); }
   if(x.semana_previa) t.push(`<span class="tag prev">Anterior a la ventana</span>`);
