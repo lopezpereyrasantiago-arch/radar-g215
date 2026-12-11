@@ -318,6 +318,7 @@ details.pp[open] summary::before{transform:rotate(90deg)}
       <label class="tog"><input type="checkbox" id="agrupar"> Agrupar por rubro</label>
       <label class="tog"><input type="checkbox" id="concontacto"> Solo con contactos de oferentes</label>
       <label class="tog"><input type="checkbox" id="solonov"> Solo novedades <span id="nnov"></span></label>
+      <label class="tog" id="togincwrap" hidden><input type="checkbox" id="toginc"> Ver ocultas por defecto<span id="ninc"></span></label>
     </div>
 
     <div class="legend" id="legend"></div>
@@ -1059,6 +1060,7 @@ function render(){
   const nArch=st.cat==='apertura'?items.filter(x=>x.categoria==='apertura'&&fueraSA(x)).length:0;
   let pie=nArch?`<div class="archnote">${st.verArch?`Se muestran también ${nArch} licitación${nArch>1?'es':''} que ya salieron de Sobres abiertos por antigüedad.`:`${nArch} licitación${nArch>1?'es':''} con la novedad quitada hace más de ${SALIDA_DIAS} días no se muestra${nArch>1?'n':''}: ${nArch>1?'quedan':'queda'} en la <a href="../memoria/" target="_blank" rel="noopener">Memoria</a>.`} <button class="btn sm" type="button" id="verArch">${st.verArch?'Ocultarlas':'Mostrarlas'}</button></div>`:'';
   const nInc=st.cat==='apertura'?items.filter(x=>incompletaSA(x)&&!fueraSA(x)).length:0;
+  { const _w=document.getElementById('togincwrap'); if(_w){ _w.hidden=!(st.cat==='apertura'&&nInc>0); const _c=document.getElementById('toginc'); if(_c)_c.checked=st.verInc; const _n=document.getElementById('ninc'); if(_n)_n.textContent=nInc?' ('+nInc+')':''; } }
   const pieInc=nInc?`<div class="archnote">${st.verInc?`Se muestran también ${nInc} licitaciones con sobres abiertos sin fecha de apertura o sin oferentes publicados (marcadas “Sin datos del acta”).`:`${nInc} licitaciones con sobres abiertos sin fecha de apertura o sin oferentes publicados no se muestran: el radar sigue buscando el acta y aparecen acá cuando se publica. Están en la <a href="../memoria/" target="_blank" rel="noopener">Memoria</a>.`} <button class="btn sm" type="button" id="verInc">${st.verInc?'Ocultarlas':'Mostrarlas'}</button></div>`:'';
   pie=pieInc+pie;
   if(!L.length){ $('out').innerHTML=`<div class="empty">No hay licitaciones con estos filtros. Probá con “Todos los rubros” o todas las jurisdicciones.</div>`+pie; return; }
@@ -1243,6 +1245,7 @@ $('solonov').onchange=e=>{st.solonov=e.target.checked; render();};
 $('amb').onchange=e=>{st.amb=e.target.value; render();};
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('#verArch'); if(!b) return; st.verArch=!st.verArch; header(); render(); });
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('#verInc'); if(!b) return; st.verInc=!st.verInc; header(); render(); });
+document.addEventListener('change',e=>{ if(e.target&&e.target.id==='toginc'){ st.verInc=e.target.checked; header(); render(); } });
 
 /* ---------- modo día / oscuro ---------- */
 const root=document.documentElement, themeMq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
