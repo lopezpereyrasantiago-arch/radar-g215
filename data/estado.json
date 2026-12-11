@@ -1,8 +1,8 @@
 {
  "radar": {
-  "items": 1604,
+  "items": 1613,
   "personas": 142,
-  "generado": "2026-12-11T09:40:00-03:00",
+  "generado": "2026-12-11T10:15:00-03:00",
   "codigo_actualizado": false
  },
  "memoria": {
@@ -12,7 +12,7 @@
   "fuentes": 27,
   "config": 12
  },
- "publicado": "2026-12-11T12:44:17+00:00",
+ "publicado": "2026-12-11T13:09:55+00:00",
  "radar_codigo": "1bf8db4a6895659a",
  "memoria_codigo": "77eba6cfe13778e4",
  "avisos": [
