@@ -1,8 +1,8 @@
 {
  "radar": {
-  "items": 1651,
+  "items": 1604,
   "personas": 142,
-  "generado": "2026-12-10T12:40:00-03:00",
+  "generado": "2026-12-11T09:40:00-03:00",
   "codigo_actualizado": false
  },
  "memoria": {
@@ -12,10 +12,12 @@
   "fuentes": 27,
   "config": 12
  },
- "publicado": "2026-12-10T14:17:03+00:00",
+ "publicado": "2026-12-11T12:44:17+00:00",
  "radar_codigo": "1bf8db4a6895659a",
  "memoria_codigo": "77eba6cfe13778e4",
- "avisos": [],
+ "avisos": [
+  "El código de radar cambió en Claude pero no se pudo adaptar solo (Ancla encontrada 0 veces (se esperaba 1): 'https://claude.ai/artifact/TaetpDjgkuFVwtb1hcC2wF'). Se mantuvo la versión pública anterior con los datos nuevos: hay que pedirle a Claude que actualice scripts/armar_radar.py."
+ ],
  "memoria_html": {
   "codigo_actualizado": false
  },
