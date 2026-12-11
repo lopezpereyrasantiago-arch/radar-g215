@@ -405,9 +405,13 @@ function novTxt(x){ const t=x.novedad&&x.novedad.tipo;
   if(t==='nueva'){ if(sinLlamado(x)) return 'Anuncio sin llamado'; const e=estadoPub(x); return e==='nueva'?'Nueva':e==='vieja'?'Detectada tarde':'Ingresó al radar'; }
   if(t==='sobres_abiertos'){ const s=sobreInfo(x); if(s&&s.ab==='1') return 'Sobre 1 abierto'; if(s&&s.ab==='2') return 'Sobre 2 abierto (precios)'; }
   return NOVTXT[t]||'Novedad'; }
-/* 03/11/2026 (Santiago): en "Sobres abiertos" solo se muestran las licitaciones con fecha de apertura y oferentes (o ganador) publicados.
-   Las incompletas siguen en los datos para que la corrida diaria busque el acta, y aparecen cuando se completan. */
-const completa=x=>!!x.fecha_apertura&&(((x.oferentes||[]).some(o=>o&&o.empresa))||!!(x.ganador&&x.ganador.empresa));
+/* 03/11/2026 (Santiago): en "Sobres abiertos" no se muestran por defecto las licitaciones sin ningun dato del acta.
+   11/12/2026 (Santiago): se muestra toda licitacion con ALGO del acta publicado: oferentes o ganador con nombre,
+   un resultado (adjudicada, preadjudicada, oferta mas baja/unica, fracasada, desierta, anulada, suspendida, rescindida, contrato firmado)
+   o al menos la cantidad de ofertas presentadas. La fecha de apertura ya no es obligatoria para mostrarse.
+   Las demas siguen en los datos para que la corrida diaria busque el acta, y aparecen cuando se publica. */
+const enEspera=t=>{t=t||'';if(/\d+\s*oferta/i.test(t))return false;return !t||/^sobres abiertos/i.test(t)||/sin datos/i.test(t);};
+const completa=x=>((x.oferentes||[]).some(o=>o&&o.empresa))||!!(x.ganador&&x.ganador.empresa)||!enEspera(x.ganador&&x.ganador.tipo);
 const incompletaSA=x=>x.categoria==='apertura'&&!completa(x);
 const inCat=c=>items.filter(x=>x.categoria===c&&!(c==='apertura'&&(archivada(x)||(!st.verInc&&!completa(x)))));
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u}};
@@ -1061,7 +1065,7 @@ function render(){
   let pie=nArch?`<div class="archnote">${st.verArch?`Se muestran también ${nArch} licitación${nArch>1?'es':''} que ya salieron de Sobres abiertos por antigüedad.`:`${nArch} licitación${nArch>1?'es':''} con la novedad quitada hace más de ${SALIDA_DIAS} días no se muestra${nArch>1?'n':''}: ${nArch>1?'quedan':'queda'} en la <a href="../memoria/" target="_blank" rel="noopener">Memoria</a>.`} <button class="btn sm" type="button" id="verArch">${st.verArch?'Ocultarlas':'Mostrarlas'}</button></div>`:'';
   const nInc=st.cat==='apertura'?items.filter(x=>incompletaSA(x)&&!fueraSA(x)).length:0;
   { const _w=document.getElementById('togincwrap'); if(_w){ _w.hidden=!(st.cat==='apertura'&&nInc>0); const _c=document.getElementById('toginc'); if(_c)_c.checked=st.verInc; const _n=document.getElementById('ninc'); if(_n)_n.textContent=nInc?' ('+nInc+')':''; } }
-  const pieInc=nInc?`<div class="archnote">${st.verInc?`Se muestran también ${nInc} licitaciones con sobres abiertos sin fecha de apertura o sin oferentes publicados (marcadas “Sin datos del acta”).`:`${nInc} licitaciones con sobres abiertos sin fecha de apertura o sin oferentes publicados no se muestran: el radar sigue buscando el acta y aparecen acá cuando se publica. Están en la <a href="../memoria/" target="_blank" rel="noopener">Memoria</a>.`} <button class="btn sm" type="button" id="verInc">${st.verInc?'Ocultarlas':'Mostrarlas'}</button></div>`:'';
+  const pieInc=nInc?`<div class="archnote">${st.verInc?`Se muestran también ${nInc} licitaciones con sobres abiertos sin ningún dato del acta todavía (marcadas “Sin datos del acta”).`:`${nInc} licitaciones con sobres abiertos sin ningún dato del acta (ni oferentes, ni resultado) no se muestran: el radar sigue buscando el acta y aparecen acá cuando se publica. Están en la <a href="../memoria/" target="_blank" rel="noopener">Memoria</a>.`} <button class="btn sm" type="button" id="verInc">${st.verInc?'Ocultarlas':'Mostrarlas'}</button></div>`:'';
   pie=pieInc+pie;
   if(!L.length){ $('out').innerHTML=`<div class="empty">No hay licitaciones con estos filtros. Probá con “Todos los rubros” o todas las jurisdicciones.</div>`+pie; return; }
   if(!st.agrupar){ $('out').innerHTML=`<div class="cards">${L.map(card).join('')}</div>`+pie; return; }
