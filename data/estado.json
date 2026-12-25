@@ -1,18 +1,17 @@
 {
  "radar": {
-  "items": 1850,
+  "items": 1928,
   "personas": 142,
-  "generado": "2026-12-21T10:50:00-03:00",
+  "generado": "2026-12-25T20:09:00-03:00",
   "codigo_actualizado": false
  },
  "memoria": {
-  "licitaciones": 2456,
+  "licitaciones": 2537,
   "contactos": 21,
-  "personas": 2,
   "fuentes": 27,
   "config": 12
  },
- "publicado": "2026-12-21T13:50:38+00:00",
+ "publicado": "2026-12-25T23:10:25+00:00",
  "radar_codigo": "1bf8db4a6895659a",
  "memoria_codigo": "77eba6cfe13778e4",
  "avisos": [
